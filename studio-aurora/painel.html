@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Painel Administrativo — Studio Aurora (Prévia Demonstrativa)</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles: base + painel -->
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assets/css/painel.css">
+</head>
+<body>
+  <!-- Faixa de aviso do painel -->
+  <div class="panel-demo-banner" role="status" aria-live="polite">
+    Prévia do painel administrativo — dados fictícios de demonstração
+  </div>
+
+  <header class="panel-header" role="banner">
+    <div class="panel-header-inner">
+      <a href="index.html" class="panel-logo" aria-label="Voltar ao site público">
+        <span class="logo-name">Aurora</span>
+        <span class="logo-sub">PAINEL · DEMO</span>
+      </a>
+
+      <nav class="panel-nav" aria-label="Navegação do painel">
+        <ul class="panel-nav-list">
+          <li><a href="#dashboard" class="panel-nav-link is-active" aria-current="page">Visão Geral</a></li>
+          <li><a href="#agenda" class="panel-nav-link">Agenda do Dia</a></li>
+          <li><a href="#metricas" class="panel-nav-link">Métricas</a></li>
+          <li><a href="#config" class="panel-nav-link">Configurações</a></li>
+        </ul>
+      </nav>
+
+      <div class="panel-user">
+        <span class="panel-user-name">Proprietária (Demo)</span>
+        <a href="index.html" class="btn btn-secondary btn-sm" aria-label="Ver site público">Ver site</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="panel-main" id="dashboard" role="main">
+    <div class="panel-container">
+      <!-- Cabeçalho da página -->
+      <header class="panel-page-header">
+        <div>
+          <h1 class="panel-page-title">Painel do Studio Aurora</h1>
+          <p class="panel-page-subtitle">Ambiente demonstrativo · nenhum dado real</p>
+        </div>
+        <div class="panel-page-actions">
+          <span class="panel-date" id="panelDate"></span>
+        </div>
+      </header>
+
+      <!-- Cards de resumo -->
+      <section class="panel-resumo" aria-labelledby="resumo-title">
+        <h2 id="resumo-title" class="sr-only">Resumo do dia</h2>
+        <div class="panel-cards">
+          <article class="panel-card">
+            <div class="panel-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            </div>
+            <div class="panel-card-content">
+              <p class="panel-card-value" id="cardAgendamentos">12</p>
+              <p class="panel-card-label">Agendamentos hoje</p>
+            </div>
+          </article>
+
+          <article class="panel-card">
+            <div class="panel-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div class="panel-card-content">
+              <p class="panel-card-value" id="cardHorariosLivres">8</p>
+              <p class="panel-card-label">Horários livres</p>
+            </div>
+          </article>
+
+          <article class="panel-card">
+            <div class="panel-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="panel-card-content">
+              <p class="panel-card-value" id="cardClientesUnicos">10</p>
+              <p class="panel-card-label">Clientes únicas</p>
+            </div>
+          </article>
+
+          <article class="panel-card">
+            <div class="panel-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <div class="panel-card-content">
+              <p class="panel-card-value" id="cardFaturamento">R$ 4.850</p>
+              <p class="panel-card-label">Faturamento do dia</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Serviços mais procurados + Gráfico semanal -->
+      <section class="panel-dashboard-grid" aria-labelledby="dashboard-title">
+        <div class="panel-section">
+          <h2 id="dashboard-title" class="panel-section-title">Serviços mais procurados hoje</h2>
+          <ul class="panel-ranking" role="list" aria-label="Ranking de serviços">
+            <li class="panel-ranking-item">
+              <span class="panel-ranking-pos">1</span>
+              <div class="panel-ranking-info">
+                <span class="panel-ranking-name">Mechas & Loiro Iluminado</span>
+                <span class="panel-ranking-count">5 agendamentos</span>
+              </div>
+              <span class="panel-ranking-bar" style="--width: 100%"></span>
+            </li>
+            <li class="panel-ranking-item">
+              <span class="panel-ranking-pos">2</span>
+              <div class="panel-ranking-info">
+                <span class="panel-ranking-name">Corte & Escova</span>
+                <span class="panel-ranking-count">3 agendamentos</span>
+              </div>
+              <span class="panel-ranking-bar" style="--width: 60%"></span>
+            </li>
+            <li class="panel-ranking-item">
+              <span class="panel-ranking-pos">3</span>
+              <div class="panel-ranking-info">
+                <span class="panel-ranking-name">Terapia Capilar</span>
+                <span class="panel-ranking-count">2 agendamentos</span>
+              </div>
+              <span class="panel-ranking-bar" style="--width: 40%"></span>
+            </li>
+            <li class="panel-ranking-item">
+              <span class="panel-ranking-pos">4</span>
+              <div class="panel-ranking-info">
+                <span class="panel-ranking-name">Produção para Eventos</span>
+                <span class="panel-ranking-count">1 agendamento</span>
+              </div>
+              <span class="panel-ranking-bar" style="--width: 20%"></span>
+            </li>
+            <li class="panel-ranking-item">
+              <span class="panel-ranking-pos">5</span>
+              <div class="panel-ranking-info">
+                <span class="panel-ranking-name">Manicure & Pedicure</span>
+                <span class="panel-ranking-count">1 agendamento</span>
+              </div>
+              <span class="panel-ranking-bar" style="--width: 20%"></span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="panel-section">
+          <h2 class="panel-section-title">Agendamentos da semana</h2>
+          <div class="panel-chart-wrapper" role="img" aria-label="Gráfico de barras: agendamentos por dia da semana. Segunda: 8, Terça: 12, Quarta: 10, Quinta: 14, Sexta: 16, Sábado: 18">
+            <div class="panel-chart" id="panelChart">
+              <!-- Barras geradas via JS -->
+            </div>
+            <table class="panel-chart-table" aria-hidden="true">
+              <thead>
+                <tr><th scope="col">Dia</th><th scope="col">Agendamentos</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Segunda</td><td>8</td></tr>
+                <tr><td>Terça</td><td>12</td></tr>
+                <tr><td>Quarta</td><td>10</td></tr>
+                <tr><td>Quinta</td><td>14</td></tr>
+                <tr><td>Sexta</td><td>16</td></tr>
+                <tr><td>Sábado</td><td>18</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Agenda do dia -->
+      <section class="panel-section" id="agenda" aria-labelledby="agenda-title">
+        <header class="panel-section-header">
+          <h2 id="agenda-title" class="panel-section-title">Agenda de hoje <span class="panel-section-badge">Dados fictícios</span></h2>
+          <div class="panel-section-actions">
+            <button class="btn btn-secondary btn-sm" disabled aria-label="Imprimir agenda (indisponível na demo)">Imprimir</button>
+            <button class="btn btn-primary btn-sm" disabled aria-label="Nova reserva (indisponível na demo)">+ Nova reserva</button>
+          </div>
+        </header>
+
+        <div class="panel-table-wrapper">
+          <table class="panel-table" role="grid" aria-label="Agendamentos do dia">
+            <thead>
+              <tr>
+                <th scope="col">Horário</th>
+                <th scope="col">Cliente</th>
+                <th scope="col">Serviço</th>
+                <th scope="col">Profissional</th>
+                <th scope="col">Status</th>
+                <th scope="col"><span class="sr-only">Ações</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><time>09:00</time></td>
+                <td>Cliente fictícia 01</td>
+                <td>Mechas & Loiro Iluminado</td>
+                <td>Ana Silva (demo)</td>
+                <td><span class="panel-status panel-status--confirmado">Confirmado</span></td>
+                <td><button class="panel-action-btn" disabled aria-label="Ver detalhes (demo)">Ver</button></td>
+              </tr>
+              <tr>
+                <td><time>10:00</time></td>
+                <td>Cliente fictícia 02</td>
+                <td>Corte & Escova</td>
+                <td>Equipe demonstrativa</td>
+                <td><span class="panel-status panel-status--confirmado">Confirmado</span></td>
+                <td><button class="panel-action-btn" disabled aria-label="Ver detalhes (demo)">Ver</button></td>
+              </tr>
+              <tr>
+                <td><time>11:00</time></td>
+                <td>Cliente fictícia 03</td>
+                <td>Terapia Capilar</td>
+                <td>Maria Santos (demo)</td>
+                <td><span class="panel-status panel-status--pendente">Pendente</span></td>
+                <td><button class="panel-action-btn" disabled aria-label="Ver detalhes (demo)">Ver</button></td>
+              </tr>
+              <tr>
+                <td><time>12:00</time></td>
+                <td>—</td>
+                <td colspan="3" class="panel-empty-slot">Horário livre</td>
+                <td><button class="panel-action-btn panel-action-btn--add" disabled aria-label="Agendar (demo)">+</button></td>
+              </tr>
+              <tr>
+                <td><time>13:00</time></td>
+                <td>Cliente fictícia 04</td>
+                <td>Produção para Eventos</td>
+                <td>Equipe demonstrativa</td>
+                <td><span class="panel-status panel-status--confirmado">Confirmado</span></td>
+                <td><button class="panel-action-btn" disabled aria-label="Ver detalhes (demo)">Ver</button></td>
+              </tr>
+              <tr>
+                <td><time>14:00</time></td>
+                <td>Cliente fictícia 05</td>
+                <td>Coloração & Retoque de Raiz</td>
+                <td>Ana Silva (demo)</td>
+                <td><span class="panel-status panel-status--em-andamento">Em andamento</span></td>
+                <td><button class="panel-action-btn" disabled aria-label="Ver detalhes (demo)">Ver</button></td>
+              </tr>
+              <tr>
+                <td><time>15:00</time></td>
+                <td>Cliente fictícia 06</td>
+                <td>Manicure & Pedicure</td>
+                <td>Equipe demonstrativa</td>
+                <td><span class="panel-status panel-status--confirmado">Confirmado</span></td>
+                <td><button class="panel-action-btn" disabled aria-label="Ver detalhes (demo)">Ver</button></td>
+              </tr>
+              <tr>
+                <td><time>16:00</time></td>
+                <td>—</td>
+                <td colspan="3" class="panel-empty-slot">Horário livre</td>
+                <td><button class="panel-action-btn panel-action-btn--add" disabled aria-label="Agendar (demo)">+</button></td>
+              </tr>
+              <tr>
+                <td><time>17:00</time></td>
+                <td>Cliente fictícia 07</td>
+                <td>Mechas & Loiro Iluminado</td>
+                <td>Maria Santos (demo)</td>
+                <td><span class="panel-status panel-status--confirmado">Confirmado</span></td>
+                <td><button class="panel-action-btn" disabled aria-label="Ver detalhes (demo)">Ver</button></td>
+              </tr>
+              <tr>
+                <td><time>18:00</time></td>
+                <td>Cliente fictícia 08</td>
+                <td>Tratamentos & Nutrição</td>
+                <td>Equipe demonstrativa</td>
+                <td><span class="panel-status panel-status--pendente">Pendente</span></td>
+                <td><button class="panel-action-btn" disabled aria-label="Ver detalhes (demo)">Ver</button></td>
+              </tr>
+              <tr>
+                <td><time>19:00</time></td>
+                <td>—</td>
+                <td colspan="3" class="panel-empty-slot">Horário livre</td>
+                <td><button class="panel-action-btn panel-action-btn--add" disabled aria-label="Agendar (demo)">+</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="panel-footer" role="contentinfo">
+    <div class="panel-container">
+      <p class="panel-footer-text">Prévia demonstrativa · LaCode · <a href="index.html">Voltar ao site público</a></p>
+      <p class="panel-footer-disclaimer">Todos os dados exibidos são fictícios e servem apenas para demonstração visual do painel administrativo.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Data atual no cabeçalho
+    const dateEl = document.getElementById('panelDate');
+    if (dateEl) {
+      const now = new Date();
+      dateEl.textContent = now.toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+    }
+
+    // Gráfico de barras semanal (CSS puro)
+    const chartData = [
+      { label: 'Seg', value: 8 },
+      { label: 'Ter', value: 12 },
+      { label: 'Qua', value: 10 },
+      { label: 'Qui', value: 14 },
+      { label: 'Sex', value: 16 },
+      { label: 'Sáb', value: 18 }
+    ];
+
+    const maxValue = Math.max(...chartData.map(d => d.value));
+    const chart = document.getElementById('panelChart');
+    if (chart) {
+      chart.innerHTML = chartData.map(d => `
+        <div class="panel-chart-bar" style="--height: ${(d.value / maxValue) * 100}%">
+          <span class="panel-chart-value">${d.value}</span>
+          <span class="panel-chart-label">${d.label}</span>
+        </div>
+      `).join('');
+    }
+  </script>
+</body>
+</html>

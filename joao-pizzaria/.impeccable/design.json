@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T12:00:00Z",
+  "title": "Design System: João Pizzaria",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Forno Slate",
+        "canonical": "#14140F",
+        "tonalRamp": ["#0B0B08", "#14140F", "#1E1F18", "#2A2B23", "#3B3C33", "#5E5F54", "#92927F", "#EDE9D8"]
+      },
+      "ink-raised": {
+        "role": "neutral",
+        "displayName": "Raised Slate",
+        "canonical": "#1B1C16",
+        "tonalRamp": ["#101009", "#1B1C16", "#25261F", "#33342B", "#45463B", "#6B6C5E", "#A0A08C", "#F0ECDA"]
+      },
+      "cream": {
+        "role": "neutral",
+        "displayName": "Cream Ink",
+        "canonical": "#FFF9E1",
+        "tonalRamp": ["#36342A", "#565445", "#7D7A66", "#A8A48B", "#D2CEB5", "#E9E4CE", "#F6F1DD", "#FFF9E1"]
+      },
+      "green": {
+        "role": "secondary",
+        "displayName": "Manjericão",
+        "canonical": "#2D5F4D",
+        "tonalRamp": ["#0E2119", "#153326", "#1D4434", "#2D5F4D", "#3F7A64", "#5F9B85", "#93BFAF", "#D2E7DE"]
+      },
+      "green-deep": {
+        "role": "secondary",
+        "displayName": "Deep Basil",
+        "canonical": "#204535",
+        "tonalRamp": ["#0A1712", "#10241C", "#183427", "#204535", "#2D5F4D", "#437A64", "#7BA595", "#CFE2D9"]
+      },
+      "coral": {
+        "role": "primary",
+        "displayName": "Coral Heat",
+        "canonical": "#EA524A",
+        "tonalRamp": ["#3A100D", "#6A1D18", "#A62F28", "#EA524A", "#F07A70", "#F5A29A", "#F9C8C2", "#FDE7E3"]
+      },
+      "coral-ink": {
+        "role": "primary",
+        "displayName": "Coral Ink",
+        "canonical": "#9C2B26",
+        "tonalRamp": ["#2B0A08", "#4C1411", "#731F1B", "#9C2B26", "#C24A43", "#D77973", "#E7A9A4", "#F6DEDA"]
+      },
+      "navy": {
+        "role": "tertiary",
+        "displayName": "Cold Ash Navy",
+        "canonical": "#232F5D",
+        "tonalRamp": ["#0A0F22", "#121A38", "#1B264B", "#232F5D", "#35457E", "#5B6BA3", "#96A2C6", "#D6DBEA"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Section headlines and the hero promise; tight tracking, intentional line breaks." },
+      "hero": { "displayName": "Hero", "purpose": "Only the first viewport headline." },
+      "accent": { "displayName": "Serif Accent", "purpose": "Instrument Serif italic phrase inside a headline, or a standalone quote." },
+      "body": { "displayName": "Body", "purpose": "Paragraphs, descriptions, and menu copy capped at 46–52ch." },
+      "label": { "displayName": "Label", "purpose": "Uppercase meta, fact captions, navigation labels; never below 0.72rem." }
+    },
+    "shadows": [
+      { "name": "float", "value": "0 12px 30px rgba(0, 0, 0, 0.28)", "purpose": "Floating WhatsApp button at rest." },
+      { "name": "float-hover", "value": "0 16px 36px rgba(0, 0, 0, 0.32)", "purpose": "Floating WhatsApp button on hover." }
+    ],
+    "motion": [
+      { "name": "ease-out-expo", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Reveals, hovers, drawer entry, image zooms." },
+      { "name": "ease-in-out-soft", "value": "cubic-bezier(0.65, 0, 0.35, 1)", "purpose": "Color and background state changes." },
+      { "name": "hero-drift", "value": "26s ease-in-out infinite alternate", "purpose": "Slow scale drift of the hero still; disabled under reduced motion." },
+      { "name": "marquee", "value": "32s linear infinite", "purpose": "Ticker loop; paused on hover/focus, slowed to 48s under reduced motion." }
+    ],
+    "breakpoints": [
+      { "name": "nav", "value": "1100px" },
+      { "name": "stack", "value": "900px" },
+      { "name": "mobile", "value": "640px" },
+      { "name": "small", "value": "400px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Coral pill for ordering; the only high-heat action on the page.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Pedir no WhatsApp <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3rem;padding:0 1.5rem;border-radius:999px;background:#EA524A;color:#14140F;font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:.9rem;font-weight:600;line-height:1;text-decoration:none;transition:background .3s cubic-bezier(.65,0,.35,1),transform .3s cubic-bezier(.16,1,.3,1)}.ds-btn-primary svg{width:1.05rem;height:1.05rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s cubic-bezier(.16,1,.3,1)}.ds-btn-primary:hover{background:#FFF9E1;transform:translateY(-1px)}.ds-btn-primary:hover svg{transform:translateX(3px)}.ds-btn-primary:focus-visible{outline:2px solid #EA524A;outline-offset:4px}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Hairline pill for secondary paths on dark surfaces.",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#\">Ver cardápio</a>",
+      "css": ".ds-btn-ghost{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:0 1.5rem;border:1px solid rgba(255,249,225,.34);border-radius:999px;background:transparent;color:#FFF9E1;font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:.9rem;font-weight:600;line-height:1;text-decoration:none;transition:background .3s cubic-bezier(.65,0,.35,1),color .3s cubic-bezier(.65,0,.35,1),border-color .3s}.ds-btn-ghost:hover{background:#FFF9E1;color:#14140F;border-color:#FFF9E1}.ds-btn-ghost:focus-visible{outline:2px solid #EA524A;outline-offset:4px}"
+    },
+    {
+      "name": "Filter Chip",
+      "kind": "chip",
+      "refersTo": "filter-chip",
+      "description": "Category filter on the cream menu; active is a solid slate pill.",
+      "html": "<div class=\"ds-filters\"><button class=\"ds-chip is-active\">Todas</button><button class=\"ds-chip\">Especiais</button><button class=\"ds-chip\">Vegetarianas</button></div>",
+      "css": ".ds-filters{display:flex;flex-wrap:wrap;gap:.45rem}.ds-chip{padding:.55rem 1rem;border:1px solid rgba(20,20,15,.3);border-radius:999px;background:transparent;color:#14140F;font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:.76rem;font-weight:500;cursor:pointer;transition:background .25s,color .25s,border-color .25s}.ds-chip:hover{background:rgba(20,20,15,.06)}.ds-chip.is-active{background:#14140F;color:#FFF9E1;border-color:#14140F}.ds-chip:focus-visible{outline:2px solid #EA524A;outline-offset:3px}"
+    },
+    {
+      "name": "Dish Row",
+      "kind": "card",
+      "refersTo": "dish-row",
+      "description": "Menu line item: name and description left, price right, hairline separated.",
+      "html": "<article class=\"ds-dish\"><div><h3 class=\"ds-dish-name\">Margherita <span class=\"ds-dish-flag\">Mais pedida</span></h3><p class=\"ds-dish-desc\">Molho de tomate San Marzano DOP, muçarela de búfala, manjericão fresco e azeite extra virgem.</p></div><span class=\"ds-dish-price\"><small>R$</small>48</span></article>",
+      "css": ".ds-dish{display:flex;align-items:flex-start;justify-content:space-between;gap:1.3rem;margin:0 -.75rem;padding:1.25rem .75rem;border-bottom:1px solid rgba(20,20,15,.16);color:#14140F;font-family:'Bricolage Grotesque',system-ui,sans-serif;transition:background .3s cubic-bezier(.65,0,.35,1),color .3s,padding-left .35s cubic-bezier(.16,1,.3,1)}.ds-dish:hover{background:#2D5F4D;color:#FFF9E1;padding-left:1.15rem}.ds-dish-name{display:flex;align-items:baseline;flex-wrap:wrap;gap:.55rem;font-size:1.08rem;font-weight:600;letter-spacing:-.025em;line-height:1.2;margin:0}.ds-dish-flag{font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:#9C2B26;border:1px solid rgba(156,43,38,.35);border-radius:999px;padding:.22rem .45rem}.ds-dish:hover .ds-dish-flag{color:#FFF9E1;border-color:rgba(255,249,225,.34)}.ds-dish-desc{margin:.32rem 0 0;font-size:.85rem;line-height:1.5;color:rgba(20,20,15,.75);max-width:46ch}.ds-dish:hover .ds-dish-desc{color:rgba(255,249,225,.78)}.ds-dish-price{flex-shrink:0;font-size:1.05rem;font-weight:500;color:#9C2B26}.ds-dish:hover .ds-dish-price{color:#FFF9E1}.ds-dish-price small{font-size:.72rem;margin-right:.08rem}"
+    },
+    {
+      "name": "Site Header",
+      "kind": "nav",
+      "description": "Transparent over the hero, cream once scrolled; links gain an underline.",
+      "html": "<header class=\"ds-header\"><a class=\"ds-wordmark\" href=\"#\">João Pizzaria<span></span></a><nav class=\"ds-nav\"><a href=\"#\">História</a><a href=\"#\">Cardápio</a><a href=\"#\">Contato</a></nav><a class=\"ds-header-cta\" href=\"#\">Pedir agora</a></header>",
+      "css": ".ds-header{display:flex;align-items:center;justify-content:space-between;gap:2rem;height:5.2rem;padding:0 clamp(1.25rem,4.4vw,4.5rem);background:#14140F;color:#FFF9E1;font-family:'Bricolage Grotesque',system-ui,sans-serif}.ds-wordmark{display:inline-flex;align-items:baseline;gap:.3rem;font-size:1.08rem;font-weight:600;letter-spacing:-.035em;text-decoration:none;color:inherit}.ds-wordmark span{width:6px;height:6px;border-radius:50%;background:#EA524A}.ds-nav{display:flex;gap:2rem}.ds-nav a{position:relative;font-size:.8rem;font-weight:500;color:inherit;text-decoration:none;opacity:.82;transition:opacity .25s}.ds-nav a::after{content:'';position:absolute;left:0;right:0;bottom:-.4rem;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s cubic-bezier(.16,1,.3,1)}.ds-nav a:hover{opacity:1}.ds-nav a:hover::after{transform:scaleX(1);transform-origin:left}.ds-header-cta{display:inline-flex;align-items:center;min-height:2.5rem;padding:0 1.1rem;border-radius:999px;background:#EA524A;color:#14140F;font-size:.8rem;font-weight:600;text-decoration:none}.ds-header-cta:hover{background:#FFF9E1}"
+    },
+    {
+      "name": "Sticky Film Frame",
+      "kind": "custom",
+      "description": "Full-bleed scroll-scrubbed film with chapter copy, percentage counter, and coral progress line.",
+      "html": "<section class=\"ds-film\"><div class=\"ds-film-pin\"><div class=\"ds-film-media\"></div><div class=\"ds-film-ui\"><div class=\"ds-film-top\"><span>A montagem</span><span class=\"ds-film-count\"><b>00</b>/ 100</span></div><h2 class=\"ds-film-title\">Oito fatias.<br><em>Um só destino.</em></h2><div class=\"ds-film-bottom\"><div class=\"ds-film-progress\"><span></span></div><p>Role para montar ↓</p></div></div></div></section>",
+      "css": ".ds-film{position:relative;height:340svh;background:#0F100C;color:#FFF9E1;font-family:'Bricolage Grotesque',system-ui,sans-serif}.ds-film-pin{position:sticky;top:0;height:100svh;overflow:hidden}.ds-film-media{position:absolute;inset:0;background:radial-gradient(80% 70% at 50% 46%,#4A3A2A,#161713 70%)}.ds-film-ui{position:relative;height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:2rem clamp(1.25rem,4.4vw,4.5rem)}.ds-film-top{display:flex;justify-content:space-between;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,249,225,.78)}.ds-film-count b{font-family:'Instrument Serif',Georgia,serif;font-size:1.45rem;font-weight:400;letter-spacing:0;margin-right:.35rem}.ds-film-title{font-size:clamp(2.4rem,5.2vw,5.1rem);font-weight:500;line-height:.94;letter-spacing:-.055em;margin:0}.ds-film-title em{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400}.ds-film-bottom{display:flex;align-items:center;gap:1.4rem}.ds-film-progress{flex:1;height:1px;background:rgba(255,249,225,.18)}.ds-film-progress span{display:block;width:38%;height:100%;background:#EA524A}.ds-film-bottom p{font-size:.72rem;text-transform:uppercase;letter-spacing:.17em;color:rgba(255,249,225,.58);white-space:nowrap;margin:0}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Open Oven",
+    "overview": "The page is built like the inside of a wood-fired oven at night: a slate field with the pizza lit at the center, cream type cut like a poster, and heat released only where the visitor can act. Nothing is boxed into cards. Content is set in rules and columns like a menu pinned to the wall, and the black field is allowed to breathe between chapters.\n\nThe system treats the client's film as architecture, not decoration. The sticky assembly section turns scroll into the ingredient that puts the pizza back together; every other section is arranged around that one mechanism. Material language is dry and matte: hairline rules, flat fills, no glossy panels.",
+    "keyCharacteristics": [
+      "Slate first: the base is near-black, and cream is the ink, not the background.",
+      "Coral is a verb: it appears only on actions, prices, and the single emphasized word.",
+      "Bricolage Grotesque carries the voice; Instrument Serif italic is a whisper, never the whole sentence.",
+      "Full-bleed imagery from the film, framed by rules instead of cards.",
+      "Quiet motion: reveals, a drifting hero plate, and one scroll-scrubbed film."
+    ],
+    "rules": [
+      { "name": "The One Coral Rule", "body": "Coral covers less than 8% of any viewport. If two coral elements compete in the same frame, one of them is wrong.", "section": "colors" },
+      { "name": "The Serif Is a Whisper Rule", "body": "Instrument Serif italic appears only as the last emphasized phrase of a headline or as a standalone quote. Roman Bricolage always carries the sentence.", "section": "typography" },
+      { "name": "The Hairline Rule", "body": "If a boundary is needed, draw a 1px rule at 16–18% opacity. Do not wrap content in a shadowed card.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do start dark and let cream sections arrive as a change of temperature.",
+      "Do set large headlines with tight tracking (-0.05em to -0.058em) and intentional line breaks.",
+      "Do keep coral for actions, prices, and exactly one emphasized phrase per headline.",
+      "Do use hairline rules and the 2px/999px corner pair as the only boundaries.",
+      "Do keep the film scrub under the visitor's control, so it still works when reduced motion is requested.",
+      "Do keep functional labels at 0.72rem or larger."
+    ],
+    "donts": [
+      "Don't introduce card grids with icon + title + paragraph.",
+      "Don't use raw coral for small text on cream; use Coral Ink (#9C2B26).",
+      "Don't set a full headline in Instrument Serif italic; the italic is an accent.",
+      "Don't add gradients to text, hard drop shadows, or glass panels.",
+      "Don't let the hero drift or entrance transitions run when the visitor asks for reduced motion; the ticker slows to 48s and the film stays scroll-driven.",
+      "Don't add a kicker or eyebrow label above a headline that already says the same thing."
+    ]
+  }
+}

@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#14140F">
+    <meta name="description" content="João Pizzaria — pizza napolitana de fermentação natural, assada em forno a lenha a 450 °C. Cardápio, delivery e retirada em São Paulo.">
+    <title>João Pizzaria — Forno a lenha, desde 2004</title>
+    <link rel="preload" href="assets/fonts/bricolage-500.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="assets/fonts/instrument-italic.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Pular para o conteúdo</a>
+    <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+    <!-- Header -->
+    <header class="site-header" id="header">
+        <div class="shell header-inner">
+            <a href="#inicio" class="wordmark" aria-label="João Pizzaria — início">
+                João Pizzaria<span class="wordmark-dot" aria-hidden="true"></span>
+            </a>
+
+            <nav class="desktop-nav" aria-label="Navegação principal">
+                <a href="#montagem">Montagem</a>
+                <a href="#historia">História</a>
+                <a href="#cardapio">Cardápio</a>
+                <a href="#depoimentos">Depoimentos</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <div class="header-actions">
+                <a class="btn btn-coral btn-sm header-cta" href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20na%20Jo%C3%A3o%20Pizzaria!" target="_blank" rel="noopener">
+                    Pedir agora
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+                <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="drawer" aria-label="Abrir menu">
+                    <span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile drawer -->
+    <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu de navegação" hidden>
+        <div class="drawer-head">
+            <span class="label">Menu</span>
+            <button class="drawer-close" id="drawer-close" aria-label="Fechar menu">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            </button>
+        </div>
+        <nav class="drawer-nav" aria-label="Navegação mobile">
+            <a href="#inicio"><span>01</span>Início</a>
+            <a href="#montagem"><span>02</span>A montagem</a>
+            <a href="#historia"><span>03</span>História</a>
+            <a href="#cardapio"><span>04</span>Cardápio</a>
+            <a href="#depoimentos"><span>05</span>Depoimentos</a>
+            <a href="#contato"><span>06</span>Contato</a>
+        </nav>
+        <div class="drawer-foot">
+            <a class="btn btn-coral btn-block" href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20na%20Jo%C3%A3o%20Pizzaria!" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.7 17.6L.3 23.7l6.3-1.6A11.8 11.8 0 0 0 20.5 3.5Zm-8.3 18a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7.9.9-3.6-.2-.4a9.8 9.8 0 1 1 8.4 4.7Zm5.4-7.3c-.3-.2-1.7-.9-2-.9-.3-.1-.5-.2-.7.1l-.9 1.1c-.2.2-.4.2-.7.1a8 8 0 0 1-4-3.5c-.2-.4 0-.5.1-.7l.6-.7c.1-.2.1-.4 0-.6l-.9-2.1c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.7 5.8 5.1.8.3 1.5.5 2 .7.8.2 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.6-.4Z"/></svg>
+                Pedir no WhatsApp
+            </a>
+            <p>Terça a domingo · 18h às 23h30</p>
+        </div>
+    </div>
+
+    <main id="main">
+
+        <!-- Hero -->
+        <section class="hero" id="inicio" aria-labelledby="hero-title">
+            <div class="hero-media">
+                <img src="assets/img/hero-pizza.jpg" alt="Pizza artesanal com fatias de tomate, pimentão, azeitonas e queijo derretido sobre uma chapa escura" fetchpriority="high">
+            </div>
+            <div class="hero-veil"></div>
+
+            <div class="shell hero-grid">
+                <div class="hero-copy">
+                    <h1 class="hero-title" id="hero-title">
+                        A pizza<br><em>se monta</em><br>diante de você.
+                    </h1>
+                </div>
+
+                <div class="hero-side">
+                    <p>Massa de fermentação natural, tomate San Marzano DOP e muçarela de búfala. O resto é fogo, tempo e vinte anos de mão.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-coral" href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20na%20Jo%C3%A3o%20Pizzaria!" target="_blank" rel="noopener">
+                            Pedir no WhatsApp
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </a>
+                        <a class="btn btn-ghost" href="#cardapio">Ver cardápio</a>
+                    </div>
+                </div>
+
+                <div class="hero-foot">
+                    <dl class="hero-facts">
+                        <div><dt>desde</dt><dd>2004</dd></div>
+                        <div><dt>fermentação</dt><dd>48h</dd></div>
+                        <div><dt>forno</dt><dd>450°C</dd></div>
+                        <div><dt>assamento</dt><dd>90s</dd></div>
+                    </dl>
+                    <a class="hero-scroll" href="#montagem">
+                        <span>Role para montar</span>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M6 14l6 6 6-6"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ticker -->
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track">
+                <span>Massa 48 horas</span><i></i>
+                <span>Forno a lenha</span><i></i>
+                <span>Muçarela de búfala</span><i></i>
+                <span>San Marzano DOP</span><i></i>
+                <span>90 segundos</span><i></i>
+                <span>Desde 2004</span><i></i>
+                <span>Massa 48 horas</span><i></i>
+                <span>Forno a lenha</span><i></i>
+                <span>Muçarela de búfala</span><i></i>
+                <span>San Marzano DOP</span><i></i>
+                <span>90 segundos</span><i></i>
+                <span>Desde 2004</span><i></i>
+            </div>
+        </div>
+
+        <!-- Montagem (scroll video) -->
+        <section class="assembly" id="montagem" aria-labelledby="assembly-title">
+            <div class="assembly-pin">
+                <video class="assembly-video" id="assembly-video" src="assets/video/pizza-scroll.mp4" poster="assets/img/pizza-aberta.jpg" muted playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+                <div class="assembly-shade" aria-hidden="true"></div>
+
+                <div class="shell assembly-ui">
+                    <div class="assembly-top">
+                        <span class="label label-cream">A montagem</span>
+                        <span class="assembly-count" aria-hidden="true"><b id="assembly-pct">00</b><span>/ 100</span></span>
+                    </div>
+
+                    <h2 class="assembly-title" id="assembly-title">Oito fatias.<br><em>Um só destino.</em></h2>
+
+                    <div class="assembly-chapters" id="assembly-chapters">
+                        <article class="chapter is-active" data-chapter="0">
+                            <span class="chapter-n">01</span>
+                            <div>
+                                <h3>Tudo começa separado.</h3>
+                                <p>Farinha, água, fogo, tempo. Nada é pizza até encontrar o seu lugar.</p>
+                            </div>
+                        </article>
+                        <article class="chapter" data-chapter="1">
+                            <span class="chapter-n">02</span>
+                            <div>
+                                <h3>Uma a uma, elas voltam.</h3>
+                                <p>Oito fatias se aproximam como quem sabe exatamente onde pertence.</p>
+                            </div>
+                        </article>
+                        <article class="chapter" data-chapter="2">
+                            <span class="chapter-n">03</span>
+                            <div>
+                                <h3>No fim, é uma só.</h3>
+                                <p>O que sai do forno não é a soma das partes. É a João Pizzaria.</p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="assembly-bottom">
+                        <div class="assembly-progress" aria-hidden="true"><span id="assembly-progress"></span></div>
+                        <p class="assembly-hint">Role para montar <span aria-hidden="true">↓</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Historia -->
+        <section class="story" id="historia" aria-labelledby="story-title">
+            <div class="shell">
+                <div class="story-head" data-reveal>
+                    <h2 class="display" id="story-title">O tempo é o nosso <em>ingrediente secreto.</em></h2>
+                    <div class="story-intro">
+                        <p>Fundada em 2004 pelo Sr. João, a João Pizzaria nasceu para trazer a pizza napolitana ao Brasil sem pressa — e sem atalhos.</p>
+                        <p>A massa descansa 48 horas. O forno chega a 450 °C. A pizza fica 90 segundos no fogo. É só isso, e é tudo.</p>
+                    </div>
+                </div>
+
+                <div class="story-body">
+                    <figure class="story-figure" data-reveal>
+                        <img src="assets/img/pizza-inteira.jpg" alt="Pizza inteira recém-saída do forno, cortada em oito fatias, sobre pedra escura" loading="lazy">
+                        <figcaption><span>Forno a lenha · 450 °C</span><span>Oito fatias</span></figcaption>
+                    </figure>
+
+                    <div class="craft-list">
+                        <article class="craft" data-reveal style="--d:0ms">
+                            <span class="craft-value">48h</span>
+                            <div>
+                                <h3>Fermentação natural</h3>
+                                <p>Farinha, água, sal e tempo. A massa descansa dois dias para ficar leve, aerada e fácil de digerir.</p>
+                            </div>
+                        </article>
+                        <article class="craft" data-reveal style="--d:80ms">
+                            <span class="craft-value">450°</span>
+                            <div>
+                                <h3>Forno a lenha</h3>
+                                <p>O coração da casa. A lenha mantém a chama alta e o assoalho quente, do primeiro pedido ao último.</p>
+                            </div>
+                        </article>
+                        <article class="craft" data-reveal style="--d:160ms">
+                            <span class="craft-value">90s</span>
+                            <div>
+                                <h3>Um minuto e meio</h3>
+                                <p>Tempo suficiente para a borda inflar e dourar, o queijo derreter e o centro continuar macio.</p>
+                            </div>
+                        </article>
+                        <article class="craft" data-reveal style="--d:240ms">
+                            <span class="craft-value">20</span>
+                            <div>
+                                <h3>Anos de mão</h3>
+                                <p>Receitas que atravessaram duas décadas sem mudar de ideia sobre o que é uma boa pizza.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cardapio -->
+        <section class="menu" id="cardapio" aria-labelledby="menu-title">
+            <div class="shell">
+                <div class="menu-head" data-reveal>
+                    <h2 class="display" id="menu-title">Do forno <em>à mesa.</em></h2>
+                    <div class="menu-intro">
+                        <p>Oito fatias por pizza, massa de 48 horas e ingredientes escolhidos um a um. Escolha por categoria ou peça direto.</p>
+                        <p class="menu-note">Borda recheada de catupiry + R$ 8. Preços sujeitos a alteração sem aviso.</p>
+                    </div>
+                </div>
+
+                <div class="filters" role="group" aria-label="Filtrar cardápio">
+                    <button class="filter is-active" data-filter="todas" aria-pressed="true">Todas</button>
+                    <button class="filter" data-filter="tradicionais" aria-pressed="false">Tradicionais</button>
+                    <button class="filter" data-filter="especiais" aria-pressed="false">Especiais da casa</button>
+                    <button class="filter" data-filter="vegetarianas" aria-pressed="false">Vegetarianas</button>
+                    <button class="filter" data-filter="doces" aria-pressed="false">Doces</button>
+                    <button class="filter" data-filter="bebidas" aria-pressed="false">Bebidas</button>
+                </div>
+
+                <div class="menu-grid" id="menu-grid" aria-live="polite">
+                    <article class="dish" data-cat="tradicionais">
+                        <div class="dish-body">
+                            <h3 class="dish-name">Margherita <span class="dish-flag">Mais pedida</span></h3>
+                            <p class="dish-desc">Molho de tomate San Marzano DOP, muçarela de búfala, manjericão fresco e azeite extra virgem.</p>
+                        </div>
+                        <span class="dish-price"><small>R$</small>48</span>
+                    </article>
+                    <article class="dish" data-cat="tradicionais">
+                        <div class="dish-body">
+                            <h3 class="dish-name">Pepperoni</h3>
+                            <p class="dish-desc">Molho de tomate, muçarela, pepperoni artesanal crocante e orégano.</p>
+                        </div>
+                        <span class="dish-price"><small>R$</small>52</span>
+                    </article>
+                    <article class="dish" data-cat="tradicionais">
+                        <div class="dish-body">
+                            <h3 class="dish-name">Calabresa</h3>
+                            <p class="dish-desc">Molho de tomate, muçarela, calabresa fatiada, cebola roxa e orégano.</p>
+                        </div>
+                        <span class="dish-price"><small>R$</small>46</span>
+                    </article>
+                    <article class="dish" data-cat="tradicionais">
+                        <div class="dish-body">
+                            <h3 class="dish-name">Portuguesa</h3>
+                            <p class="dish-desc">Molho de tomate, muçarela, presunto, ovos, cebola, azeitonas, ervilha e orégano.</p>
+                        </div>
+                        <span class="dish-price"><small>R$</small>54</span>
+                    </article>
+
+                    <article class="dish" data-cat="especiais">
+                        <div class="dish-body">
+                            <h3 class="dish-name">João Especial <span class="dish-flag">Da casa</span></h3>
+                            <p class="dish-desc">Muçarela de búfala, prosciutto di Parma, rúcula selvagem, lascas de parmesão e azeite trufado.</p>
+                        </div>
+                        <span class="dish-price"><small>R$</small>68</span>
+                    </article>
+                    <article class="dish" data-cat="especiais">
+                        <div class="dish-body">
+                            <h3 class="dish-name">Quattro Formaggi</h3>
+                            <p class="dish-desc">Muçarela de búfala, gorgonzola, parmesão de 24 meses, provolone e mel de acácia.</p>
+                        </div>
+                        <span class="dish-price"><small>R$</small>62</span>
+                    </article>
+                    <article class="dish" data-cat="especiais">
+                        <div class="dish-body">
+                            <h3 class="dish-name">Funghi Trufado</h3>
+                            <p class="dish-desc">Creme de funghi porcini, muçarela de búfala, cogumelos paris salteados, trufa negra e tomilho.</p>
+                        </div>
+                        <span class="dish-price"><small>R$</small>65</span>
+                    </article>
+                    <article class="dish" data-cat="especiais">
+                        <div class="dish-body">
+                            <h3 class="dish-name">Burrata &amp; Parma</h3>
+                            <p class="dish-desc">Molho de tomate, muçarela, burrata inteira, prosciutto di Parma, rúcula e azeite de manjericão.</p>
+                        </div>
+                        <span class="dish-price"><small>R$</small>72</span>
+                    </article>
+
+                    <article class="dish" data-cat="vegetarianas">
+                        <div class="dish-body">
+                            <h3 class="dish-name">Vegetariana</h3>
+                            <p class="dish-desc">Berinjela grelhada, abobrinha, pimentões coloridos, cebola roxa, azeitonas e muçarela.</p>
+                        </div>
+                        <span class="dish-price"><small>R$</small>52</span>
+                    </article>
+                    <article class="dish" data-cat="vegetarianas">
+                        <div class="dish-body">
+                            <h3 class="dish-name">Caprese</h3>
+                            <p class="dish-desc">Muçarela de búfala, tomates cereja confitados, manjericão e redução de balsâmico.</p>
+                        </div>
+                        <span class="dish-price"><small>R$</small>56</span>
+                    </article>
+                    <article class="dish" data-cat="vegetarianas">
+                        <div class="dish-body">
+                            <h3 class="dish-name">Espinafre &amp; Ricota</h3>
+                            <p class="dish-desc">Creme de ricota temperada, espinafre salteado no alho, muçarela, noz-moscada e tomates secos.</p>
+                        </div>
+                        <span class="dish-price"><small>R$</small>54</span>
+                    </article>
+
+                    <article class="dish" data-cat="doces">
+                        <div class="dish-body">
+                            <h3 class="dish-name">Nutella &amp; Morangos <span class="dish-flag">Mais pedida</span></h3>
+                            <p class="dish-desc">Nutella generosa, morangos frescos fatiados, leite condensado e açúcar de confeiteiro.</p>
+                        </div>
+                        <span class="dish-price"><small>R$</small>48</span>
+                    </article>
+                    <article class="dish" data-cat="doces">
+                        <div class="dish-body">
+                            <h3 class="dish-name">Doce de Leite &amp; Banana</h3>
+                            <p class="dish-desc">Doce de leite argentino, bananas caramelizadas, canela e creme de avelã.</p>
+                        </div>
+                        <span class="dish-price"><small>R$</small>46</span>
+                    </article>
+                    <article class="dish" data-cat="doces">
+                        <div class="dish-body">
+                            <h3 class="dish-name">Romeu e Julieta</h3>
+                            <p class="dish-desc">Goiabada cascão artesanal, queijo minas meia cura, canela e doce de leite.</p>
+                        </div>
+                        <span class="dish-price"><small>R$</small>44</span>
+                    </article>
+
+                    <article class="dish" data-cat="bebidas">
+                        <div class="dish-body">
+                            <h3 class="dish-name">Refrigerantes</h3>
+                            <p class="dish-desc">Lata 350 ml. Coca-Cola, Coca-Cola Zero, Guaraná Antarctica, Sprite, Fanta laranja ou uva.</p>
+                        </div>
+                        <span class="dish-price"><small>R$</small>6</span>
+                    </article>
+                    <article class="dish" data-cat="bebidas">
+                        <div class="dish-body">
+                            <h3 class="dish-name">Sucos Naturais</h3>
+                            <p class="dish-desc">500 ml. Laranja, maracujá, abacaxi com hortelã, melancia ou limão.</p>
+                        </div>
+                        <span class="dish-price"><small>R$</small>12</span>
+                    </article>
+                    <article class="dish" data-cat="bebidas">
+                        <div class="dish-body">
+                            <h3 class="dish-name">Cerveja Long Neck</h3>
+                            <p class="dish-desc">Heineken, Stella Artois, Corona, Colorado ou Baden Baden.</p>
+                        </div>
+                        <span class="dish-price"><small>R$</small>14</span>
+                    </article>
+                    <article class="dish" data-cat="bebidas">
+                        <div class="dish-body">
+                            <h3 class="dish-name">Água Mineral</h3>
+                            <p class="dish-desc">500 ml, com ou sem gás.</p>
+                        </div>
+                        <span class="dish-price"><small>R$</small>4</span>
+                    </article>
+                </div>
+
+                <div class="menu-foot">
+                    <p>Delivery próprio com taxa grátis acima de R$ 50. Retirada no balcão sem taxa.</p>
+                    <a class="text-link" href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20na%20Jo%C3%A3o%20Pizzaria!" target="_blank" rel="noopener">
+                        Pedir pelo WhatsApp
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Estudo / momentos -->
+        <section class="study" id="momentos" aria-labelledby="study-title">
+            <div class="shell study-head" data-reveal>
+                <h2 class="display" id="study-title">Um estudo <em>em oito fatias.</em></h2>
+                <p>A mesma pizza, três tempos: inteira, em partes e servida. Clique para ver de perto.</p>
+            </div>
+
+            <div class="study-grid">
+                <figure class="study-item study-tall" data-reveal>
+                    <button class="study-open" data-src="assets/img/pizza-inteira.jpg" data-caption="Inteira — forno a lenha, 450 °C" aria-label="Ampliar imagem: pizza inteira">
+                        <img src="assets/img/pizza-inteira.jpg" alt="Pizza inteira sobre chapa escura" loading="lazy">
+                        <span class="study-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5M11 8v6M8 11h6"/></svg></span>
+                    </button>
+                    <figcaption><span>01 — Inteira</span><span>450 °C</span></figcaption>
+                </figure>
+
+                <div class="study-quote" data-reveal>
+                    <p>Toda pizza é um acordo entre o fogo e a paciência.</p>
+                    <span>Forno a lenha · desde 2004</span>
+                </div>
+
+                <figure class="study-item" data-reveal>
+                    <button class="study-open" data-src="assets/img/pizza-fatia.jpg" data-caption="No meio — cada fatia no seu lugar" aria-label="Ampliar imagem: pizza em movimento">
+                        <img src="assets/img/pizza-fatia.jpg" alt="Fatia de pizza sendo separada do restante" loading="lazy">
+                        <span class="study-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5M11 8v6M8 11h6"/></svg></span>
+                    </button>
+                    <figcaption><span>02 — No meio</span><span>O corte</span></figcaption>
+                </figure>
+
+                <figure class="study-item study-tall" data-reveal>
+                    <button class="study-open" data-src="assets/img/pizza-aberta.jpg" data-caption="Servida — do nosso jeito" aria-label="Ampliar imagem: fatias abertas">
+                        <img src="assets/img/pizza-aberta.jpg" alt="Fatias de pizza abertas sobre a chapa" loading="lazy">
+                        <span class="study-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5M11 8v6M8 11h6"/></svg></span>
+                    </button>
+                    <figcaption><span>03 — Servida</span><span>Do nosso jeito</span></figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Depoimentos -->
+        <section class="voices" id="depoimentos" aria-labelledby="voices-title">
+            <div class="shell voices-grid">
+                <div class="voices-head" data-reveal>
+                    <h2 class="display" id="voices-title">Quem senta <em>à mesa, volta.</em></h2>
+                    <div class="voices-meta">
+                        <span class="voices-counter"><b id="voice-index">01</b> / 03</span>
+                        <div class="voices-arrows">
+                            <button class="icon-btn" id="voice-prev" aria-label="Depoimento anterior"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+                            <button class="icon-btn" id="voice-next" aria-label="Próximo depoimento"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="voices-stage" id="voices-stage" data-reveal>
+                    <article class="voice is-active">
+                        <div class="voice-stars" aria-label="5 de 5 estrelas">
+                            <svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg>
+                        </div>
+                        <blockquote>A melhor pizza da região. A massa é incrível, leve e saborosa. O atendimento é impecável e o ambiente super aconchegante. Já virei cliente fiel.</blockquote>
+                        <footer class="voice-author">
+                            <span class="voice-initials">MS</span>
+                            <div><b>Maria Silva</b><span>Cliente há 5 anos</span></div>
+                        </footer>
+                    </article>
+
+                    <article class="voice">
+                        <div class="voice-stars" aria-label="5 de 5 estrelas">
+                            <svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg>
+                        </div>
+                        <blockquote>Pedimos pelo WhatsApp e chegou quentinha em 35 minutos. A borda recheada de catupiry é surreal. Recomendo a João Especial.</blockquote>
+                        <footer class="voice-author">
+                            <span class="voice-initials">CE</span>
+                            <div><b>Carlos Eduardo</b><span>Delivery semanal</span></div>
+                        </footer>
+                    </article>
+
+                    <article class="voice">
+                        <div class="voice-stars" aria-label="5 de 5 estrelas">
+                            <svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg>
+                        </div>
+                        <blockquote>Levei minha família no aniversário do meu filho e foi perfeito. As pizzas doces são show à parte. Voltaremos com certeza.</blockquote>
+                        <footer class="voice-author">
+                            <span class="voice-initials">AP</span>
+                            <div><b>Ana Paula</b><span>Família de quatro</span></div>
+                        </footer>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA final -->
+        <section class="closing" aria-labelledby="closing-title">
+            <div class="closing-media">
+                <img src="assets/img/pizza-fatia.jpg" alt="" loading="lazy" aria-hidden="true">
+            </div>
+            <div class="closing-veil" aria-hidden="true"></div>
+            <div class="shell closing-inner">
+                <h2 class="closing-title" id="closing-title">Ficou com <em>vontade?</em></h2>
+                <div class="closing-side">
+                    <p>Peça pelo WhatsApp e receba quentinha, ou reserve uma mesa para comer no salão.</p>
+                    <div class="closing-actions">
+                        <a class="btn btn-coral btn-lg" href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20na%20Jo%C3%A3o%20Pizzaria!" target="_blank" rel="noopener">
+                            Pedir pelo WhatsApp
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </a>
+                        <a class="btn btn-ghost btn-lg" href="tel:+5511999999999">(11) 9999-9999</a>
+                    </div>
+                    <p class="closing-hours">Terça a domingo · 18h às 23h30</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section class="visit" id="contato" aria-labelledby="visit-title">
+            <div class="shell visit-grid">
+                <div class="visit-head" data-reveal>
+                    <h2 class="display" id="visit-title">Venha nos <em>visitar.</em></h2>
+                    <p>No coração do Centro, com o forno aceso de terça a domingo.</p>
+                </div>
+
+                <div class="visit-info" data-reveal>
+                    <div class="visit-row">
+                        <span class="label">Endereço</span>
+                        <p>Rua das Pizzas, 123<br>Centro · São Paulo, SP</p>
+                    </div>
+                    <div class="visit-row">
+                        <span class="label">Contato</span>
+                        <p><a href="tel:+5511999999999">(11) 9999-9999</a><br><a href="https://wa.me/5511999999999" target="_blank" rel="noopener">WhatsApp</a> · <a href="mailto:contato@joaopizzaria.com.br">contato@joaopizzaria.com.br</a></p>
+                    </div>
+                    <div class="visit-row">
+                        <span class="label">Horários</span>
+                        <p>Terça a quinta · 18h–23h<br>Sexta e sábado · 18h–00h<br>Domingo · 18h–22h · segunda fechado</p>
+                    </div>
+                    <div class="visit-row">
+                        <span class="label">Delivery</span>
+                        <p>
+                            <a href="https://www.ifood.com.br" target="_blank" rel="noopener">iFood</a> ·
+                            <a href="https://www.ubereats.com/br" target="_blank" rel="noopener">Uber Eats</a> ·
+                            <a href="https://www.rappi.com.br" target="_blank" rel="noopener">Rappi</a><br>
+                            Próprio pelo WhatsApp, grátis acima de R$ 50
+                        </p>
+                    </div>
+                </div>
+
+                <div class="visit-map" data-reveal>
+                    <iframe
+                        class="map-frame"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=-46.6485%2C-23.5535%2C-46.6305%2C-23.5405&amp;layer=mapnik&amp;marker=-23.547%2C-46.6395"
+                        title="Mapa da região central de São Paulo"
+                        loading="lazy"
+                        referrerpolicy="no-referrer"></iframe>
+                    <span class="map-caption">Rua das Pizzas, 123</span>
+                    <a class="map-cta" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+das+Pizzas+123+Centro+S%C3%A3o+Paulo" target="_blank" rel="noopener">
+                        Abrir rota no Google Maps
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="shell">
+            <div class="footer-top">
+                <a href="#inicio" class="footer-wordmark" aria-label="João Pizzaria — voltar ao início">João<br><em>Pizzaria</em></a>
+
+                <div class="footer-cols">
+                    <nav aria-label="Links do site">
+                        <span class="label">Navegar</span>
+                        <a href="#montagem">A montagem</a>
+                        <a href="#historia">História</a>
+                        <a href="#cardapio">Cardápio</a>
+                        <a href="#depoimentos">Depoimentos</a>
+                        <a href="#contato">Contato</a>
+                    </nav>
+                    <div>
+                        <span class="label">Pedir</span>
+                        <a href="https://wa.me/5511999999999" target="_blank" rel="noopener">WhatsApp</a>
+                        <a href="tel:+5511999999999">(11) 9999-9999</a>
+                        <a href="mailto:contato@joaopizzaria.com.br">E-mail</a>
+                    </div>
+                    <div>
+                        <span class="label">Seguir</span>
+                        <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+                        <a href="https://www.google.com/maps" target="_blank" rel="noopener">Google Maps</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2026 João Pizzaria</span>
+                <span>Feito com fogo e tempo.</span>
+                <a href="#inicio" class="back-top">Voltar ao topo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4M6 10l6-6 6 6"/></svg></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp flutuante -->
+    <a class="wa-float" href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20na%20Jo%C3%A3o%20Pizzaria!" target="_blank" rel="noopener" aria-label="Pedir pelo WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.7 17.6L.3 23.7l6.3-1.6A11.8 11.8 0 0 0 20.5 3.5Zm-8.3 18a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7.9.9-3.6-.2-.4a9.8 9.8 0 1 1 8.4 4.7Zm5.4-7.3c-.3-.2-1.7-.9-2-.9-.3-.1-.5-.2-.7.1l-.9 1.1c-.2.2-.4.2-.7.1a8 8 0 0 1-4-3.5c-.2-.4 0-.5.1-.7l.6-.7c.1-.2.1-.4 0-.6l-.9-2.1c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.7 5.8 5.1.8.3 1.5.5 2 .7.8.2 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.6-.4Z"/></svg>
+        <span>Pedir agora</span>
+    </a>
+
+    <!-- Lightbox -->
+    <dialog class="lightbox" id="lightbox" aria-label="Imagem ampliada">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Fechar imagem">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+        <img id="lightbox-img" src="assets/img/pizza-aberta.jpg" alt="" hidden>
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>

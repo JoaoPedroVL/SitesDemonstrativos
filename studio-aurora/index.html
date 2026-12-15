@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Studio Aurora — Salão de beleza premium em Linhares/ES. Mechas, loiro iluminado, terapia capilar, coloração, visagismo, penteados, maquiagem para eventos e unhas. Agendamento via WhatsApp.">
+  <meta name="theme-color" content="#FAF6EF">
+  <title>Studio Aurora — Beleza que começa na saúde dos fios | Linhares/ES</title>
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Studio Aurora — Beleza que começa na saúde dos fios">
+  <meta property="og:description" content="Salão de beleza premium em Linhares/ES. Química segura, mechas iluminadas e fios saudáveis com avaliação personalizada. Agende pelo WhatsApp.">
+  <meta property="og:image" content="assets/img/hero.jpg">
+  <meta property="og:url" content="https://studioaurora-linhares.com.br/">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- Schema.org HairSalon -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Studio Aurora",
+    "description": "Salão de beleza premium em Linhares/ES. Especializado em mechas, loiro iluminado, terapia capilar, coloração, visagismo, eventos e unhas.",
+    "url": "https://studioaurora-linhares.com.br/",
+    "telephone": "+5527999999999",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "[endereço demonstrativo]",
+      "addressLocality": "Linhares",
+      "addressRegion": "ES",
+      "addressCountry": "BR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -19.3911,
+      "longitude": -40.0719
+    },
+    "sameAs": ["https://instagram.com/studioaurora.linhares"],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "[horário a confirmar]",
+        "closes": "[horário a confirmar]"
+      }
+    ],
+    "priceRange": "$$$"
+  }
+  </script>
+
+  <!-- Fonts: Cormorant Garamond (display) + Jost (UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- 4.1 Faixa demonstrativa -->
+  <div class="demo-banner" role="status" aria-live="polite">
+    Prévia demonstrativa criada pela LaCode — ainda não é o site oficial do studio.
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="header" role="banner">
+    <div class="header-inner">
+      <a href="#inicio" class="logo" aria-label="Studio Aurora — Início">
+        <span class="logo-name">Aurora</span>
+        <span class="logo-sub">STUDIO · LINHARES</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" role="navigation" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link">Início</a></li>
+          <li><a href="#sobre" class="nav-link">O Studio</a></li>
+          <li><a href="#servicos" class="nav-link">Serviços</a></li>
+          <li><a href="#saude-capilar" class="nav-link">Saúde Capilar</a></li>
+          <li><a href="#galeria" class="nav-link">Galeria</a></li>
+          <li><a href="#agendamento" class="nav-link">Agendar</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#agendamento" class="btn btn-primary" aria-label="Agendar horário">Agendar horário</a>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menu">
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu (fullscreen) -->
+    <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Menu de navegação" hidden>
+      <div class="mobile-menu-inner">
+        <nav class="mobile-nav" role="navigation" aria-label="Menu mobile">
+          <ul class="mobile-nav-list">
+            <li><a href="#inicio" class="mobile-nav-link">Início</a></li>
+            <li><a href="#sobre" class="mobile-nav-link">O Studio</a></li>
+            <li><a href="#servicos" class="mobile-nav-link">Serviços</a></li>
+            <li><a href="#saude-capilar" class="mobile-nav-link">Saúde Capilar</a></li>
+            <li><a href="#galeria" class="mobile-nav-link">Galeria</a></li>
+            <li><a href="#agendamento" class="mobile-nav-link">Agendar</a></li>
+            <li><a href="https://wa.me/5527999999999" class="mobile-nav-link mobile-nav-whatsapp" target="_blank" rel="noopener">WhatsApp (27) 99999-9999</a></li>
+          </ul>
+        </nav>
+        <a href="#agendamento" class="btn btn-primary mobile-cta">Agendar horário</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 4.2 Hero -->
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <picture>
+          <!-- TODO: substituir por foto real do Instagram do studio -->
+          <source media="(max-width: 767px)" srcset="assets/img/hero.jpg" type="image/jpeg">
+          <img src="assets/img/hero.jpg" alt="Cabelo loiro iluminado em movimento, fotografia editorial de alta qualidade" width="1920" height="1080">
+        </picture>
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-content">
+        <h1 id="hero-title" class="hero-title">
+          Beleza começa na saúde dos fios.
+        </h1>
+        <p class="hero-subtitle">
+          Química segura, mechas iluminadas e fios saudáveis, com avaliação personalizada antes de qualquer transformação.
+        </p>
+        <div class="hero-actions">
+          <a href="#agendamento" class="btn btn-primary">Agendar meu horário</a>
+          <a href="#servicos" class="btn btn-outline-light">Conhecer os serviços</a>
+        </div>
+        <ul class="hero-badges" aria-label="Diferenciais do studio" role="list">
+          <li>Avaliação dos fios</li>
+          <li>Linhas profissionais premium</li>
+          <li>Produção para eventos</li>
+        </ul>
+      </div>
+
+      <a href="#sobre" class="scroll-indicator" aria-label="Rolar para conhecer o studio">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+      </a>
+    </section>
+
+    <!-- 4.3 O Studio (Sobre) -->
+    <section id="sobre" class="section section-sobre" aria-labelledby="sobre-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="sobre-title" class="section-title">
+            Beleza que respeita quem você é
+          </h2>
+        </header>
+
+        <div class="sobre-grid">
+          <div class="sobre-image" aria-hidden="true">
+            <picture>
+              <!-- TODO: substituir por foto real do ambiente/equipe do studio -->
+              <source media="(max-width: 767px)" srcset="assets/img/studio.jpg" type="image/jpeg">
+              <img src="assets/img/studio.jpg" alt="Ambiente interno do Studio Aurora: espaço elegante, iluminação suave, cadeiras de couro, espelhos grandes" width="1200" height="800" loading="lazy">
+            </picture>
+          </div>
+
+          <div class="sobre-text">
+            <p>O studio nasceu do desejo de cuidar de mulheres de forma completa: técnica, saúde dos fios e acolhimento. Cada atendimento começa com escuta e avaliação; nenhuma química é feita sem entender o histórico e a saúde do cabelo.</p>
+            <p>Beleza, aqui, é realçar a identidade de cada cliente, não transformá-la em outra pessoa. Trabalhamos com marcas profissionais premium e protocolos que priorizam a integridade da fibra capilar.</p>
+            <blockquote class="sobre-quote" aria-label="Frase de assinatura do studio">
+              <p>"Cuidar de você é a nossa forma de servir."</p>
+            </blockquote>
+
+            <ul class="sobre-diferenciais" role="list" aria-label="Diferenciais do studio">
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg>
+                Avaliação capilar individual
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 6L12 22L4 6"/><path d="M10 18H14"/></svg>
+                Produtos profissionais originais
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                Equipe especializada
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                Ambiente pensado para relaxar
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.4 Serviços -->
+    <section id="servicos" class="section section-servicos" aria-labelledby="servicos-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="servicos-title" class="section-title">Escolha o seu cuidado</h2>
+        </header>
+
+        <!-- Filtros -->
+        <div class="servicos-filter" role="group" aria-label="Filtrar serviços por categoria">
+          <button class="filter-btn is-active" data-filter="todos" aria-pressed="true">Todos</button>
+          <button class="filter-btn" data-filter="cabelo" aria-pressed="false">Cabelo</button>
+          <button class="filter-btn" data-filter="tratamento" aria-pressed="false">Tratamento</button>
+          <button class="filter-btn" data-filter="eventos" aria-pressed="false">Eventos</button>
+          <button class="filter-btn" data-filter="unhas" aria-pressed="false">Unhas</button>
+        </div>
+
+        <!-- Grade editorial de serviços -->
+        <div class="servicos-grid" id="servicosGrid" role="list" aria-label="Lista de serviços">
+
+          <!-- 1. Mechas & Loiro Iluminado -->
+          <article class="servico-item" data-category="cabelo" role="listitem">
+            <div class="servico-media">
+              <picture>
+                <!-- TODO: substituir por foto real de mechas do studio -->
+                <source media="(max-width: 767px)" srcset="assets/img/servico-mechas.jpg" type="image/jpeg">
+                <img src="assets/img/servico-mechas.jpg" alt="Mechas loiro iluminado em cabelo longo, resultado natural e saudável" width="600" height="800" loading="lazy">
+              </picture>
+            </div>
+            <div class="servico-content">
+              <h3 class="servico-title">Mechas &amp; Loiro Iluminado</h3>
+              <p class="servico-desc">Técnica personalizada para iluminar com saúde, respeitando o fundo natural e a integridade dos fios.</p>
+              <p class="servico-price">a partir de <span>[valor a confirmar]</span></p>
+              <a href="#agendamento" class="servico-cta" data-servico="Mechas & Loiro Iluminado" aria-label="Agendar Mechas & Loiro Iluminado">Agendar este serviço →</a>
+            </div>
+          </article>
+
+          <!-- 2. Cor & Visagismo -->
+          <article class="servico-item" data-category="cabelo" role="listitem">
+            <div class="servico-media">
+              <picture>
+                <!-- TODO: substituir por foto real de visagismo/coloração -->
+                <source media="(max-width: 767px)" srcset="assets/img/servico-visagismo.jpg" type="image/jpeg">
+                <img src="assets/img/servico-visagismo.jpg" alt="Análise de cor pessoal aplicada ao cabelo, paleta de tons harmoniosos" width="600" height="800" loading="lazy">
+              </picture>
+            </div>
+            <div class="servico-content">
+              <h3 class="servico-title">Cor &amp; Visagismo</h3>
+              <p class="servico-desc">Análise das cores que harmonizam com você para definir a tonalidade ideal do seu cabelo.</p>
+              <p class="servico-price">a partir de <span>[valor a confirmar]</span></p>
+              <a href="#agendamento" class="servico-cta" data-servico="Cor & Visagismo" aria-label="Agendar Cor & Visagismo">Agendar este serviço →</a>
+            </div>
+          </article>
+
+          <!-- 3. Coloração & Retoque de Raiz -->
+          <article class="servico-item" data-category="cabelo" role="listitem">
+            <div class="servico-media">
+              <picture>
+                <!-- TODO: substituir por foto real de coloração -->
+                <source media="(max-width: 767px)" srcset="assets/img/servico-coloracao.jpg" type="image/jpeg">
+                <img src="assets/img/servico-coloracao.jpg" alt="Coloração profissional com cobertura perfeita e brilho intenso" width="600" height="800" loading="lazy">
+              </picture>
+            </div>
+            <div class="servico-content">
+              <h3 class="servico-title">Coloração &amp; Retoque de Raiz</h3>
+              <p class="servico-desc">Cobertura e brilho com produtos profissionais [marca profissional] para resultado duradouro.</p>
+              <p class="servico-price">a partir de <span>[valor a confirmar]</span></p>
+              <a href="#agendamento" class="servico-cta" data-servico="Coloração & Retoque de Raiz" aria-label="Agendar Coloração & Retoque de Raiz">Agendar este serviço →</a>
+            </div>
+          </article>
+
+          <!-- 4. Terapia Capilar -->
+          <article class="servico-item" data-category="tratamento" role="listitem">
+            <div class="servico-media">
+              <picture>
+                <!-- TODO: substituir por foto real de terapia capilar -->
+                <source media="(max-width: 767px)" srcset="assets/img/servico-terapia.jpg" type="image/jpeg">
+                <img src="assets/img/servico-terapia.jpg" alt="Avaliação do couro cabeludo e terapia capilar especializada" width="600" height="800" loading="lazy">
+              </picture>
+            </div>
+            <div class="servico-content">
+              <h3 class="servico-title">Terapia Capilar</h3>
+              <p class="servico-desc">Diagnóstico do couro cabeludo e protocolos para queda, oleosidade, descamação e reconstrução.</p>
+              <p class="servico-price">a partir de <span>[valor a confirmar]</span></p>
+              <a href="#agendamento" class="servico-cta" data-servico="Terapia Capilar" aria-label="Agendar Terapia Capilar">Agendar este serviço →</a>
+            </div>
+          </article>
+
+          <!-- 5. Tratamentos & Nutrição -->
+          <article class="servico-item" data-category="tratamento" role="listitem">
+            <div class="servico-media">
+              <picture>
+                <!-- TODO: substituir por foto real de tratamento/nutrição -->
+                <source media="(max-width: 767px)" srcset="assets/img/servico-tratamento.jpg" type="image/jpeg">
+                <img src="assets/img/servico-tratamento.jpg" alt="Ritual de nutrição e reconstrução capilar com produtos premium" width="600" height="800" loading="lazy">
+              </picture>
+            </div>
+            <div class="servico-content">
+              <h3 class="servico-title">Tratamentos &amp; Nutrição</h3>
+              <p class="servico-desc">Rituais com linhas profissionais premium para reconstruir, nutrir e devolver movimento aos fios.</p>
+              <p class="servico-price">a partir de <span>[valor a confirmar]</span></p>
+              <a href="#agendamento" class="servico-cta" data-servico="Tratamentos & Nutrição" aria-label="Agendar Tratamentos & Nutrição">Agendar este serviço →</a>
+            </div>
+          </article>
+
+          <!-- 6. Corte & Escova -->
+          <article class="servico-item" data-category="cabelo" role="listitem">
+            <div class="servico-media">
+              <picture>
+                <!-- TODO: substituir por foto real de corte/escova -->
+                <source media="(max-width: 767px)" srcset="assets/img/servico-corte.jpg" type="image/jpeg">
+                <img src="assets/img/servico-corte.jpg" alt="Corte feminino moderno com escova modelada, finalização natural" width="600" height="800" loading="lazy">
+              </picture>
+            </div>
+            <div class="servico-content">
+              <h3 class="servico-title">Corte &amp; Escova</h3>
+              <p class="servico-desc">Corte pensado para o seu rosto e sua rotina, com finalização que valoriza a textura natural.</p>
+              <p class="servico-price">a partir de <span>[valor a confirmar]</span></p>
+              <a href="#agendamento" class="servico-cta" data-servico="Corte & Escova" aria-label="Agendar Corte & Escova">Agendar este serviço →</a>
+            </div>
+          </article>
+
+          <!-- 7. Produção para Eventos -->
+          <article class="servico-item" data-category="eventos" role="listitem">
+            <div class="servico-media">
+              <picture>
+                <!-- TODO: substituir por foto real de produção noiva/formanda -->
+                <source media="(max-width: 767px)" srcset="assets/img/servico-eventos.jpg" type="image/jpeg">
+                <img src="assets/img/servico-eventos.jpg" alt="Penteado e maquiagem para noiva, produção completa elegante" width="600" height="800" loading="lazy">
+              </picture>
+            </div>
+            <div class="servico-content">
+              <h3 class="servico-title">Produção para Eventos</h3>
+              <p class="servico-desc">Penteado + maquiagem para noivas, formandas e madrinhas, tudo em um só lugar com equipe própria.</p>
+              <p class="servico-price">a partir de <span>[valor a confirmar]</span></p>
+              <a href="#agendamento" class="servico-cta" data-servico="Produção para Eventos" aria-label="Agendar Produção para Eventos">Agendar este serviço →</a>
+            </div>
+          </article>
+
+          <!-- 8. Manicure & Pedicure -->
+          <article class="servico-item" data-category="unhas" role="listitem">
+            <div class="servico-media">
+              <picture>
+                <!-- TODO: substituir por foto real de unhas -->
+                <source media="(max-width: 767px)" srcset="assets/img/servico-unhas.jpg" type="image/jpeg">
+                <img src="assets/img/servico-unhas.jpg" alt="Manicure e pedicure em ambiente relaxante, esmaltação impecável" width="600" height="800" loading="lazy">
+              </picture>
+            </div>
+            <div class="servico-content">
+              <h3 class="servico-title">Manicure &amp; Pedicure</h3>
+              <p class="servico-desc">Cuidado completo das unhas em ambiente relaxante, com produtos de alta durabilidade.</p>
+              <p class="servico-price">a partir de <span>[valor a confirmar]</span></p>
+              <a href="#agendamento" class="servico-cta" data-servico="Manicure & Pedicure" aria-label="Agendar Manicure & Pedicure">Agendar este serviço →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.5 Saúde Capilar -->
+    <section id="saude-capilar" class="section section-saude" aria-labelledby="saude-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="saude-title" class="section-title">
+            Antes da transformação, o diagnóstico
+          </h2>
+        </header>
+
+        <div class="saude-grid">
+          <div class="saude-steps" role="list" aria-label="Passos do diagnóstico capilar">
+            <article class="step" role="listitem">
+              <span class="step-number" aria-hidden="true">01</span>
+              <div class="step-content">
+                <h3 class="step-title">Escuta e histórico capilar</h3>
+                <p>Conversamos sobre sua rotina, químicas anteriores, medicações, alimentação e expectativas. O cabelo conta uma história; nós ouvimos antes de agir.</p>
+              </div>
+            </article>
+
+            <article class="step" role="listitem">
+              <span class="step-number" aria-hidden="true">02</span>
+              <div class="step-content">
+                <h3 class="step-title">Avaliação dos fios e do couro cabeludo</h3>
+                <p>Analisamos elasticidade, porosidade, densidade, estado do couro e sensibilidades. Identificamos o que o fio suporta e o que precisa antes de qualquer química.</p>
+              </div>
+            </article>
+
+            <article class="step" role="listitem">
+              <span class="step-number" aria-hidden="true">03</span>
+              <div class="step-content">
+                <h3 class="step-title">Plano de tratamento e/ou química segura</h3>
+                <p>Definimos o protocolo: preparação, técnica mais adequada, produtos [marca profissional] e cronograma. Nenhuma transformação acontece sem plano aprovado por você.</p>
+              </div>
+            </article>
+
+            <article class="step" role="listitem">
+              <span class="step-number" aria-hidden="true">04</span>
+              <div class="step-content">
+                <h3 class="step-title">Manutenção e home care orientado</h3>
+                <p>Entregamos a prescrição de cuidados para casa: shampoo, máscara, leave-in e frequência de retorno. Beleza duradoura se constrói no dia a dia.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="saude-alert">
+            <h3 class="saude-alert-title">Sinais de que seus fios pedem ajuda</h3>
+            <ul class="saude-alert-list" role="list">
+              <li>Queda excessiva ao lavar ou pentear</li>
+              <li>Coceira, ardência ou sensibilidade no couro</li>
+              <li>Oleosidade descontrolada ou ressecamento extremo</li>
+              <li>Descamação visível (caspa ou sensibilidade)</li>
+              <li>Fios que quebram com facilidade, sem elasticidade</li>
+            </ul>
+            <p class="saude-alert-cta">Se você se reconhece em algum desses sinais, agende uma avaliação. O diagnóstico é o primeiro passo para fios saudáveis de verdade.</p>
+            <a href="#agendamento" class="btn btn-primary" data-servico="Terapia Capilar" aria-label="Agendar avaliação capilar">Agendar uma avaliação</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.6 Galeria / Resultados -->
+    <section id="galeria" class="section section-galeria" aria-labelledby="galeria-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="galeria-title" class="section-title">Resultados que falam por si</h2>
+        </header>
+
+        <div class="galeria-grid" id="galeriaGrid" role="list" aria-label="Galeria de resultados">
+          <figure class="galeria-item" role="listitem">
+            <a href="assets/img/galeria-loiro.jpg" class="galeria-link" data-lightbox="galeria" aria-label="Ampliar: Mechas iluminadas">
+              <picture>
+                <!-- TODO: substituir por fotos reais de resultados do studio -->
+                <source media="(max-width: 767px)" srcset="assets/img/galeria-loiro.jpg" type="image/jpeg">
+                <img src="assets/img/galeria-loiro.jpg" alt="Mechas iluminadas em cabelo longo, loiro saudável e natural" width="800" height="1000" loading="lazy">
+              </picture>
+              <figcaption class="galeria-caption">Mechas iluminadas</figcaption>
+            </a>
+          </figure>
+
+          <figure class="galeria-item" role="listitem">
+            <a href="assets/img/galeria-salao.jpg" class="galeria-link" data-lightbox="galeria" aria-label="Ampliar: Produção para formatura">
+              <picture>
+                <!-- TODO: substituir por fotos reais de resultados do studio -->
+                <source media="(max-width: 767px)" srcset="assets/img/galeria-salao.jpg" type="image/jpeg">
+                <img src="assets/img/galeria-salao.jpg" alt="Penteado elegante e maquiagem para formatura, produção completa" width="800" height="1000" loading="lazy">
+              </picture>
+              <figcaption class="galeria-caption">Produção para formatura</figcaption>
+            </a>
+          </figure>
+
+          <figure class="galeria-item" role="listitem">
+            <a href="assets/img/servico-mechas.jpg" class="galeria-link" data-lightbox="galeria" aria-label="Ampliar: Loiro saudável">
+              <picture>
+                <source media="(max-width: 767px)" srcset="assets/img/servico-mechas.jpg" type="image/jpeg">
+                <img src="assets/img/servico-mechas.jpg" alt="Loiro saudável com brilho e movimento, técnica de mechas personalizada" width="800" height="1000" loading="lazy">
+              </picture>
+              <figcaption class="galeria-caption">Loiro saudável</figcaption>
+            </a>
+          </figure>
+
+          <figure class="galeria-item" role="listitem">
+            <a href="assets/img/servico-eventos.jpg" class="galeria-link" data-lightbox="galeria" aria-label="Ampliar: Penteado de noiva">
+              <picture>
+                <source media="(max-width: 767px)" srcset="assets/img/servico-eventos.jpg" type="image/jpeg">
+                <img src="assets/img/servico-eventos.jpg" alt="Penteado de noiva romântico com acessórios delicados" width="800" height="1000" loading="lazy">
+              </picture>
+              <figcaption class="galeria-caption">Penteado de noiva</figcaption>
+            </a>
+          </figure>
+
+          <figure class="galeria-item" role="listitem">
+            <a href="assets/img/servico-coloracao.jpg" class="galeria-link" data-lightbox="galeria" aria-label="Ampliar: Coloração rica">
+              <picture>
+                <source media="(max-width: 767px)" srcset="assets/img/servico-coloracao.jpg" type="image/jpeg">
+                <img src="assets/img/servico-coloracao.jpg" alt="Coloração castanho iluminado com reflexos dourados sutis" width="800" height="1000" loading="lazy">
+              </picture>
+              <figcaption class="galeria-caption">Coloração rica</figcaption>
+            </a>
+          </figure>
+
+          <figure class="galeria-item" role="listitem">
+            <a href="assets/img/servico-unhas.jpg" class="galeria-link" data-lightbox="galeria" aria-label="Ampliar: Unhas elegantes">
+              <picture>
+                <source media="(max-width: 767px)" srcset="assets/img/servico-unhas.jpg" type="image/jpeg">
+                <img src="assets/img/servico-unhas.jpg" alt="Manicure em tom nude elegante, acabamento impecável" width="800" height="1000" loading="lazy">
+              </picture>
+              <figcaption class="galeria-caption">Unhas elegantes</figcaption>
+            </a>
+          </figure>
+        </div>
+
+        <p class="galeria-instagram">
+          <a href="https://instagram.com/studioaurora.linhares" target="_blank" rel="noopener" aria-label="Ver mais no Instagram @studioaurora.linhares (fictício)">
+            Ver mais no Instagram <span>@studioaurora.linhares</span> <span class="instagram-ficticio">(fictício)</span>
+          </a>
+        </p>
+
+        <!-- Lightbox -->
+        <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagem ampliada" hidden>
+          <button class="lightbox-close" aria-label="Fechar ampliação">&times;</button>
+          <button class="lightbox-prev" aria-label="Imagem anterior">‹</button>
+          <button class="lightbox-next" aria-label="Próxima imagem">›</button>
+          <div class="lightbox-content">
+            <img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" aria-hidden="true">
+            <p id="lightboxCaption" class="lightbox-caption"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.7 Depoimentos -->
+    <section id="depoimentos" class="section section-depoimentos" aria-labelledby="depoimentos-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="depoimentos-title" class="section-title">O que nossas clientes sentem</h2>
+        </header>
+
+        <div class="depoimentos-carousel" id="depoimentosCarousel" role="region" aria-roledescription="carrossel" aria-label="Depoimentos de clientes">
+          <div class="depoimentos-track" id="depoimentosTrack">
+            <!-- 1 -->
+            <article class="depoimento" role="group" aria-roledescription="slide" aria-label="Depoimento 1">
+              <blockquote class="depoimento-quote">
+                <p>"[depoimento real a inserir — relato de cliente sobre a experiência de avaliação capilar, acolhimento e resultado do loiro iluminado]"</p>
+              </blockquote>
+              <footer class="depoimento-author">
+                <cite>[Cliente real a identificar]</cite>
+                <span class="depoimento-servico">Mechas & Loiro Iluminado</span>
+              </footer>
+            </article>
+
+            <!-- 2 -->
+            <article class="depoimento" role="group" aria-roledescription="slide" aria-label="Depoimento 2">
+              <blockquote class="depoimento-quote">
+                <p>"[depoimento real a inserir — relato de cliente sobre produção completa para casamento, penteado + maquiagem, tranquilidade no dia]"</p>
+              </blockquote>
+              <footer class="depoimento-author">
+                <cite>[Cliente real a identificar]</cite>
+                <span class="depoimento-servico">Produção para Eventos</span>
+              </footer>
+            </article>
+
+            <!-- 3 -->
+            <article class="depoimento" role="group" aria-roledescription="slide" aria-label="Depoimento 3">
+              <blockquote class="depoimento-quote">
+                <p>"[depoimento real a inserir — relato de cliente sobre terapia capilar, recuperação de queda/quebra, confiança na equipe]"</p>
+              </blockquote>
+              <footer class="depoimento-author">
+                <cite>[Cliente real a identificar]</cite>
+                <span class="depoimento-servico">Terapia Capilar</span>
+              </footer>
+            </article>
+          </div>
+
+          <div class="depoimentos-nav" aria-label="Navegação do carrossel">
+            <button class="carousel-btn carousel-prev" aria-label="Depoimento anterior">‹</button>
+            <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Ir para depoimento"></div>
+            <button class="carousel-btn carousel-next" aria-label="Próximo depoimento">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.8 Agendamento -->
+    <section id="agendamento" class="section section-agendamento" aria-labelledby="agendamento-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="agendamento-title" class="section-title">Reserve seu momento</h2>
+        </header>
+
+        <div class="agendamento-wrapper">
+          <!-- Progress steps -->
+          <nav class="agendamento-progress" aria-label="Etapas do agendamento">
+            <ol class="progress-steps">
+              <li class="progress-step is-active" data-step="1">
+                <span class="step-circle" aria-hidden="true">1</span>
+                <span class="step-label">Serviço</span>
+              </li>
+              <li class="progress-step" data-step="2">
+                <span class="step-circle" aria-hidden="true">2</span>
+                <span class="step-label">Profissional</span>
+              </li>
+              <li class="progress-step" data-step="3">
+                <span class="step-circle" aria-hidden="true">3</span>
+                <span class="step-label">Dia e hora</span>
+              </li>
+              <li class="progress-step" data-step="4">
+                <span class="step-circle" aria-hidden="true">4</span>
+                <span class="step-label">Confirmação</span>
+              </li>
+            </ol>
+          </nav>
+
+          <!-- Step 1: Serviço -->
+          <fieldset class="agendamento-step is-active" id="step1" data-step="1" aria-labelledby="step1-title">
+            <legend id="step1-title" class="step-title">1. Escolha o serviço</legend>
+            <div class="servico-options" id="servicoOptions" role="radiogroup" aria-label="Escolha do serviço"></div>
+          </fieldset>
+
+          <!-- Step 2: Profissional -->
+          <fieldset class="agendamento-step" id="step2" data-step="2" aria-labelledby="step2-title">
+            <legend id="step2-title" class="step-title">2. Escolha a profissional</legend>
+            <div class="profissional-options" id="profissionalOptions" role="radiogroup" aria-label="Escolha da profissional">
+              <label class="option-card">
+                <input type="radio" name="profissional" value="sem-preferencia" checked>
+                <span class="option-name">Sem preferência</span>
+                <span class="option-desc">A primeira disponível</span>
+              </label>
+              <label class="option-card">
+                <input type="radio" name="profissional" value="equipe-demo">
+                <span class="option-name">Equipe demonstrativa</span>
+                <span class="option-desc">[nomes da equipe a confirmar]</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Step 3: Dia e horário -->
+          <fieldset class="agendamento-step" id="step3" data-step="3" aria-labelledby="step3-title">
+            <legend id="step3-title" class="step-title">3. Escolha o dia e horário</legend>
+            <div class="calendar-wrapper">
+              <div class="calendar-header">
+                <button class="cal-nav" id="calPrev" aria-label="Mês anterior">‹</button>
+                <span class="cal-month" id="calMonth"></span>
+                <button class="cal-nav" id="calNext" aria-label="Próximo mês">›</button>
+              </div>
+              <div class="calendar-grid" id="calendarGrid" role="grid" aria-label="Calendário de agendamento"></div>
+            </div>
+            <div class="horarios-wrapper" id="horariosWrapper" hidden>
+              <p class="horarios-label">Horários disponíveis para <strong id="selectedDate"></strong></p>
+              <div class="horarios-grid" id="horariosGrid" role="radiogroup" aria-label="Escolha do horário"></div>
+            </div>
+          </fieldset>
+
+          <!-- Step 4: Confirmação -->
+          <fieldset class="agendamento-step" id="step4" data-step="4" aria-labelledby="step4-title">
+            <legend id="step4-title" class="step-title">4. Confirme seus dados</legend>
+
+            <div class="resumo-agendamento" id="resumoAgendamento" aria-live="polite">
+              <p class="resumo-item"><span class="resumo-label">Serviço:</span> <span id="resumoServico">—</span></p>
+              <p class="resumo-item"><span class="resumo-label">Profissional:</span> <span id="resumoProfissional">—</span></p>
+              <p class="resumo-item"><span class="resumo-label">Data:</span> <span id="resumoData">—</span></p>
+              <p class="resumo-item"><span class="resumo-label">Horário:</span> <span id="resumoHorario">—</span></p>
+            </div>
+
+            <div class="form-group">
+              <label for="clienteNome">Seu nome <span class="required" aria-hidden="true">*</span></label>
+              <input type="text" id="clienteNome" name="clienteNome" required autocomplete="name" placeholder="Maria Silva" aria-describedby="nomeHelp">
+              <span id="nomeHelp" class="form-help">Como devemos chamar você no atendimento</span>
+            </div>
+
+            <div class="form-group">
+              <label for="clienteTelefone">WhatsApp <span class="required" aria-hidden="true">*</span></label>
+              <input type="tel" id="clienteTelefone" name="clienteTelefone" required placeholder="(27) 99999-9999" autocomplete="tel" aria-describedby="telHelp">
+              <span id="telHelp" class="form-help">Para confirmação e lembretes</span>
+            </div>
+
+            <p class="agendamento-disclaimer">
+              Nesta prévia, a confirmação é feita pelo WhatsApp. Na versão oficial, o agendamento pode ser 100% online, com lembrete automático.
+            </p>
+
+            <button type="button" class="btn btn-primary btn-full" id="btnConfirmarWhatsApp" aria-label="Confirmar agendamento e abrir WhatsApp">
+              Confirmar pelo WhatsApp
+            </button>
+
+            <button type="button" class="btn btn-secondary btn-full" id="btnReiniciar" aria-label="Reiniciar agendamento">
+              Recomeçar
+            </button>
+          </fieldset>
+
+          <!-- Navigation buttons -->
+          <div class="step-navigation">
+            <button type="button" class="btn btn-secondary" id="btnVoltar" aria-label="Voltar à etapa anterior" hidden>Voltar</button>
+            <button type="button" class="btn btn-primary" id="btnAvancar" aria-label="Avançar para próxima etapa">Continuar</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.9 Localização e contato -->
+    <section id="contato" class="section section-contato" aria-labelledby="contato-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="contato-title" class="section-title">Onde nos encontrar</h2>
+        </header>
+
+        <div class="contato-grid">
+          <div class="contato-info">
+            <address class="contato-endereco">
+              <h3>Endereço</h3>
+              <p>[endereço demonstrativo]</p>
+              <p>Centro — Linhares/ES</p>
+            </address>
+
+            <div class="contato-horario">
+              <h3>Horário de funcionamento</h3>
+              <p>Segunda a sábado</p>
+              <p>[horários exatos a confirmar]</p>
+              <p class="horario-obs">Observação: passou a abrir às segundas-feiras.</p>
+            </div>
+
+            <div class="contato-canais">
+              <h3>Fale conosco</h3>
+              <a href="https://wa.me/5527999999999" class="contato-link" target="_blank" rel="noopener" aria-label="WhatsApp (27) 99999-9999">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                <span>WhatsApp (27) 99999-9999</span>
+              </a>
+              <a href="https://instagram.com/studioaurora.linhares" class="contato-link" target="_blank" rel="noopener" aria-label="Instagram @studioaurora.linhares">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/></svg>
+                <span>@studioaurora.linhares <em>(fictício)</em></span>
+              </a>
+            </div>
+
+            <div class="contato-botoes">
+              <a href="https://wa.me/5527999999999" class="btn btn-primary" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=Centro+Linhares+ES" class="btn btn-secondary" target="_blank" rel="noopener">Como chegar</a>
+            </div>
+          </div>
+
+          <div class="contato-mapa">
+            <div class="mapa-wrapper">
+              <!-- Google Maps Embed - Centro Linhares ES -->
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3943.5!2d-40.0719!3d-19.3911!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDIzJzI4LjAiUyA0MMKwMDQnMTguOCJX!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+                width="100%"
+                height="400"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Mapa do Centro de Linhares/ES — localização demonstrativa">
+              </iframe>
+            </div>
+            <p class="mapa-nota">Mapa ilustrativo do Centro de Linhares/ES. Endereço exato a confirmar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 4.10 Rodapé -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="footer-logo" aria-label="Studio Aurora — Início">
+            <span class="logo-name">Aurora</span>
+            <span class="logo-sub">STUDIO · LINHARES</span>
+          </a>
+          <p class="footer-tagline">Beleza que começa na saúde dos fios.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Navegação do rodapé">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">O Studio</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#saude-capilar">Saúde Capilar</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#agendamento">Agendar</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-contato">
+          <h4>Contato</h4>
+          <address>
+            <p>[endereço demonstrativo]</p>
+            <p>Centro — Linhares/ES</p>
+            <p><a href="https://wa.me/5527999999999" target="_blank" rel="noopener">WhatsApp (27) 99999-9999</a></p>
+            <p><a href="https://instagram.com/studioaurora.linhares" target="_blank" rel="noopener">@studioaurora.linhares</a></p>
+          </address>
+        </div>
+
+        <div class="footer-painel">
+          <a href="painel.html" class="painel-link" aria-label="Área do studio (prévia do painel administrativo)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="9" rx="1"/><rect x="3" y="15" width="7" height="6" rx="1"/><rect x="14" y="15" width="7" height="6" rx="1"/></svg>
+            Área do studio (prévia)
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-credits">Prévia demonstrativa · LaCode</p>
+        <p class="footer-rights">Todos os direitos reservados. Imagens e dados ilustrativos: não representam estabelecimento real.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante WhatsApp - abre fluxo de agendamento -->
+  <button type="button" class="whatsapp-float" id="whatsappFloat" aria-label="Iniciar agendamento">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    <span class="whatsapp-tooltip">Agendar</span>
+  </button>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
