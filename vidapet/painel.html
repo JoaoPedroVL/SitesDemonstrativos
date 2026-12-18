@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel da Recepção — Prévia demonstrativa | VidaPet OS</title>
+  <meta name="description" content="Prévia demonstrativa do painel da recepção da VidaPet: agenda do dia pelo WhatsApp, fila de emergência e lembretes de vacina. Todos os dados são fictícios.">
+  <meta name="theme-color" content="#4B0E15">
+  <meta name="color-scheme" content="light">
+  <meta name="author" content="LaCode">
+  <meta name="robots" content="noindex, follow">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VidaPet OS — prévia demonstrativa">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Painel da Recepção — prévia demonstrativa do VidaPet OS">
+  <meta property="og:description" content="Agenda do WhatsApp, fila de emergência e lembretes de vacina em um só lugar. Prévia demonstrativa com dados fictícios, criada pela LaCode.">
+  <meta property="og:image" content="assets/og-painel.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Prévia do painel da recepção da VidaPet com agenda do dia e fila de emergência.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/baloo-2-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="painel" class="panel-page">
+  <a class="skip-link" href="#painel-main">Pular para o painel</a>
+
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
+      <symbol id="i-paw" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12.6c-2.5 0-5.7 2.2-5.7 4.8 0 1.6 1.2 2.5 2.7 2.5 1.2 0 2-.5 3-.5s1.8.5 3 .5c1.5 0 2.7-.9 2.7-2.5 0-2.6-3.2-4.8-5.7-4.8Zm-5.9-2.1c1.2-.3 1.8-1.8 1.4-3.2C7.1 5.9 5.7 5 4.5 5.3 3.3 5.6 2.7 7.1 3.1 8.5c.4 1.4 1.8 2.3 3 2Zm4-1.3c1.3 0 2.1-1.3 2.1-2.9C12.2 4.8 11.3 3.5 10 3.5S7.9 4.8 7.9 6.3c0 1.6.9 2.9 2.2 2.9Zm4 0c1.3 0 2.2-1.3 2.2-2.9 0-1.5-.9-2.8-2.2-2.8s-2.1 1.3-2.1 2.8c0 1.6.8 2.9 2.1 2.9Zm4.3.8c-.4-1.4-1.4-2.1-2.6-1.8-1.2.3-1.8 1.5-1.4 2.9.4 1.4 1.5 2.4 2.7 2.2 1.2-.2 1.7-1.8 1.3-3.3Z"/></symbol>
+      <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M20 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m15.8 15.8 4.4 4.4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 9.5h17M8 3.5v3M16 3.5v3M8 13.5h2M14 13.5h2M8 17h2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3.2 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-emergency" viewBox="0 0 24 24"><path d="M12 20.2S4.2 15.5 4.2 9.6A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.8 2.3c0 5.9-7.8 10.6-7.8 10.6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6.5 12h3l1.5-2.6 2 5 1.5-2.4h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-syringe" viewBox="0 0 24 24"><path d="m14.5 5.5 4 4M12 4l3.5 3.5M17.8 8.2l-8.9 9-3.6.9.9-3.6 9-8.9M11.2 11.2l1.6 1.6M8.7 13.7l1.6 1.6M19 3l2 2M4 20l-1.2 1.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8.2" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 19.5c.4-3.3 2.4-5.2 5.5-5.2s5.1 1.9 5.5 5.2M16 5.4a3.1 3.1 0 0 1 0 6M17.2 14.6c2 .6 3.1 2.3 3.3 4.9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6M20 16V6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.2 19 6v5.4c0 4.4-2.9 7.7-7 9.4-4.1-1.7-7-5-7-9.4V6l7-2.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m9 12 2.1 2.1L15.2 10" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24"><path d="M20.5 3.5 9.8 14.2M20.5 3.5l-6.6 17-3.5-6.6-6.9-3.8 17-6.6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5M12 7.6h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4 21 19.5H3L12 4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 9.5v4.2M12 16.7h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m8.2 12.2 2.6 2.6 5-5.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- Faixa demonstrativa obrigatória do painel -->
+  <div class="demo-strip demo-strip--panel" role="note">
+    <span class="demo-strip__dot" aria-hidden="true"></span>
+    <p><strong>Prévia demonstrativa do painel — dados fictícios</strong></p>
+    <span class="demo-strip__meta">VidaPet OS · protótipo LaCode</span>
+  </div>
+
+  <div class="app-shell">
+    <!-- SIDEBAR -->
+    <aside class="app-sidebar" aria-label="Navegação do painel">
+      <div class="app-sidebar__brand">
+        <a class="brand brand--app" href="painel.html" aria-label="VidaPet OS, início do painel">
+          <span class="brand-mark brand-mark--turq" aria-hidden="true"><svg class="icon"><use href="#i-paw"/></svg></span>
+          <span class="brand-text"><span class="brand-name">VidaPet</span><span class="brand-sub">Painel da recepção</span></span>
+        </a>
+        <span class="app-unit"><span>Unidade Linhares/ES</span><small>Matriz fictícia</small></span>
+      </div>
+
+      <nav class="app-nav" aria-label="Seções do painel">
+        <a class="app-nav__item is-active" href="#visao-geral" aria-current="page">
+          <svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg><span>Visão geral</span>
+        </a>
+        <a class="app-nav__item" href="#agenda">
+          <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span>Agenda do dia</span><span class="app-nav__badge">9</span>
+        </a>
+        <a class="app-nav__item" href="#emergencias">
+          <svg class="icon" aria-hidden="true"><use href="#i-emergency"/></svg><span>Emergências</span><span class="app-nav__badge app-nav__badge--alert" id="nav-emergency-badge">3</span>
+        </a>
+        <a class="app-nav__item" href="#vacinas">
+          <svg class="icon" aria-hidden="true"><use href="#i-syringe"/></svg><span>Vacinas</span><span class="app-nav__badge">4</span>
+        </a>
+        <span class="app-nav__item is-disabled" aria-disabled="true">
+          <svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><span>Tutores</span><span class="app-nav__soon">em breve</span>
+        </span>
+        <span class="app-nav__item is-disabled" aria-disabled="true">
+          <svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg><span>Relatórios</span><span class="app-nav__soon">em breve</span>
+        </span>
+      </nav>
+
+      <div class="app-sidebar__foot">
+        <div class="app-demo-card">
+          <span class="app-demo-card__title"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Ambiente demonstrativo</span>
+          <p>Nenhum dado real de tutor, pet ou negócio é usado neste painel.</p>
+          <a href="index.html">Voltar ao site <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </div>
+        <p class="app-sidebar__credit">VidaPet OS · prévia LaCode</p>
+      </div>
+    </aside>
+
+    <!-- CONTEÚDO DO PAINEL -->
+    <main class="app-main" id="painel-main">
+      <header class="app-topbar" id="visao-geral">
+        <div class="app-topbar__copy">
+          <p class="app-date"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><time datetime="2026-12-17">Quinta-feira, 17 de dezembro de 2026</time><span aria-hidden="true">·</span><span>Turno da manhã</span></p>
+          <h1>Bom dia, Ana.</h1>
+          <p class="app-greeting">A recepção começa com <strong>9 agendamentos</strong> e <strong>3 emergências</strong> na fila.</p>
+        </div>
+        <div class="app-topbar__actions">
+          <label class="app-search" for="panel-search">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+            <span class="sr-only">Buscar na agenda por pet, tutor ou serviço</span>
+            <input type="search" id="panel-search" name="panel-search" placeholder="Buscar pet, tutor ou serviço..." autocomplete="off">
+          </label>
+          <a class="btn btn--bordeaux btn--sm app-new" href="index.html#agendamento">
+            <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>Novo agendamento</span>
+          </a>
+        </div>
+      </header>
+
+      <section class="demo-callout" aria-label="Sobre esta prévia">
+        <span class="demo-callout__icon" aria-hidden="true"><svg class="icon"><use href="#i-info"/></svg></span>
+        <p><strong>Prévia demonstrativa do painel — dados fictícios.</strong> Esta tela mostra como os agendamentos que chegam pelo WhatsApp, a fila de emergência e os lembretes de vacina podem viver em um só lugar. O sistema pode ser vendido junto com o site.</p>
+        <a class="demo-callout__link" href="index.html#agendamento">Ver fluxo do tutor no site <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </section>
+
+      <!-- Indicadores -->
+      <section class="kpi-grid" aria-label="Resumo do dia">
+        <article class="kpi-card">
+          <span class="kpi-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-calendar"/></svg></span>
+          <div>
+            <p class="kpi-card__label">Na agenda hoje</p>
+            <p class="kpi-card__value">9</p>
+            <p class="kpi-card__hint">Todos chegaram pelo WhatsApp</p>
+          </div>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-card__icon kpi-card__icon--amber" aria-hidden="true"><svg class="icon"><use href="#i-clock"/></svg></span>
+          <div>
+            <p class="kpi-card__label">Aguardando</p>
+            <p class="kpi-card__value" id="kpi-waiting">4</p>
+            <p class="kpi-card__hint">Na recepção ou em sala de espera</p>
+          </div>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-card__icon kpi-card__icon--bordeaux" aria-hidden="true"><svg class="icon"><use href="#i-paw"/></svg></span>
+          <div>
+            <p class="kpi-card__label">Em atendimento</p>
+            <p class="kpi-card__value" id="kpi-attending">2</p>
+            <p class="kpi-card__hint">Consultórios e exames em andamento</p>
+          </div>
+        </article>
+        <article class="kpi-card kpi-card--attention">
+          <span class="kpi-card__icon kpi-card__icon--alert" aria-hidden="true"><svg class="icon"><use href="#i-emergency"/></svg></span>
+          <div>
+            <p class="kpi-card__label">Emergências na fila</p>
+            <p class="kpi-card__value" id="kpi-emergency">3</p>
+            <p class="kpi-card__hint">Ordenadas por risco após triagem</p>
+          </div>
+        </article>
+      </section>
+
+      <div class="app-columns">
+        <!-- AGENDA -->
+        <section class="panel-card agenda-card" id="agenda" aria-labelledby="agenda-title">
+          <div class="panel-card__head agenda-card__head">
+            <div>
+              <h2 id="agenda-title">Agenda do dia</h2>
+              <p class="panel-card__sub"><span class="origin-chip origin-chip--inline"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Recebidos pelo WhatsApp</span> <span>Confirmados pela recepção e organizados por horário.</span></p>
+            </div>
+            <div class="agenda-filters" role="group" aria-label="Filtrar agenda por status">
+              <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">Todos <span>9</span></button>
+              <button class="filter-chip" type="button" data-filter="aguardando" aria-pressed="false">Aguardando <span>4</span></button>
+              <button class="filter-chip" type="button" data-filter="confirmado" aria-pressed="false">Confirmados <span>3</span></button>
+              <button class="filter-chip" type="button" data-filter="em-atendimento" aria-pressed="false">Em atendimento <span>2</span></button>
+            </div>
+          </div>
+
+          <p class="agenda-count" id="agenda-count" aria-live="polite">Mostrando 9 de 9 agendamentos</p>
+
+          <div class="agenda-table-wrap">
+            <table class="agenda-table">
+              <caption class="sr-only">Agenda do dia da recepção da VidaPet com dados fictícios de demonstração</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Horário</th>
+                  <th scope="col">Pet</th>
+                  <th scope="col">Tutor</th>
+                  <th scope="col">Serviço</th>
+                  <th scope="col">Origem</th>
+                  <th scope="col">Status</th>
+                </tr>
+              </thead>
+              <tbody id="agenda-body">
+                <tr data-status="confirmado" data-search="mel camila duarte vacinação gata srd 08:00">
+                  <td data-label="Horário"><time datetime="08:00">08:00</time></td>
+                  <td data-label="Pet"><span class="pet-cell"><span class="pet-avatar pet-avatar--rose" aria-hidden="true">M</span><span><strong>Mel</strong><small>Gata · SRD</small></span></span></td>
+                  <td data-label="Tutor">Camila Duarte</td>
+                  <td data-label="Serviço">Vacinação</td>
+                  <td data-label="Origem"><span class="origin-chip"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</span></td>
+                  <td data-label="Status"><span class="status-pill status-pill--confirmado"><span class="status-pill__dot" aria-hidden="true"></span>Confirmado</span></td>
+                </tr>
+                <tr data-status="em-atendimento" data-search="thor juliana prado clínica geral cão golden retriever 08:30">
+                  <td data-label="Horário"><time datetime="08:30">08:30</time></td>
+                  <td data-label="Pet"><span class="pet-cell"><span class="pet-avatar pet-avatar--sand" aria-hidden="true">T</span><span><strong>Thor</strong><small>Cão · Golden retriever</small></span></span></td>
+                  <td data-label="Tutor">Juliana Prado</td>
+                  <td data-label="Serviço">Clínica geral</td>
+                  <td data-label="Origem"><span class="origin-chip"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</span></td>
+                  <td data-label="Status"><span class="status-pill status-pill--atendimento"><span class="status-pill__dot" aria-hidden="true"></span>Em atendimento</span></td>
+                </tr>
+                <tr data-status="em-atendimento" data-search="luna marcos teixeira exames laboratoriais gata siamês 09:00">
+                  <td data-label="Horário"><time datetime="09:00">09:00</time></td>
+                  <td data-label="Pet"><span class="pet-cell"><span class="pet-avatar pet-avatar--teal" aria-hidden="true">L</span><span><strong>Luna</strong><small>Gata · Siamês</small></span></span></td>
+                  <td data-label="Tutor">Marcos Teixeira</td>
+                  <td data-label="Serviço">Exames laboratoriais</td>
+                  <td data-label="Origem"><span class="origin-chip"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</span></td>
+                  <td data-label="Status"><span class="status-pill status-pill--atendimento"><span class="status-pill__dot" aria-hidden="true"></span>Em atendimento</span></td>
+                </tr>
+                <tr data-status="aguardando" data-search="bento andré sales banho e tosa cão shih-tzu 09:30">
+                  <td data-label="Horário"><time datetime="09:30">09:30</time></td>
+                  <td data-label="Pet"><span class="pet-cell"><span class="pet-avatar pet-avatar--sand" aria-hidden="true">B</span><span><strong>Bento</strong><small>Cão · Shih-tzu</small></span></span></td>
+                  <td data-label="Tutor">André Sales</td>
+                  <td data-label="Serviço">Banho e tosa</td>
+                  <td data-label="Origem"><span class="origin-chip"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</span></td>
+                  <td data-label="Status"><span class="status-pill status-pill--aguardando"><span class="status-pill__dot" aria-hidden="true"></span>Aguardando</span></td>
+                </tr>
+                <tr data-status="confirmado" data-search="nina patrícia lemos clínica geral gata srd 10:00">
+                  <td data-label="Horário"><time datetime="10:00">10:00</time></td>
+                  <td data-label="Pet"><span class="pet-cell"><span class="pet-avatar pet-avatar--rose" aria-hidden="true">N</span><span><strong>Nina</strong><small>Gata · SRD</small></span></span></td>
+                  <td data-label="Tutor">Patrícia Lemos</td>
+                  <td data-label="Serviço">Clínica geral</td>
+                  <td data-label="Origem"><span class="origin-chip"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</span></td>
+                  <td data-label="Status"><span class="status-pill status-pill--confirmado"><span class="status-pill__dot" aria-hidden="true"></span>Confirmado</span></td>
+                </tr>
+                <tr data-status="aguardando" data-search="ziggy rodrigo farias imagem raio-x ultrassom cão border collie 10:30">
+                  <td data-label="Horário"><time datetime="10:30">10:30</time></td>
+                  <td data-label="Pet"><span class="pet-cell"><span class="pet-avatar pet-avatar--teal" aria-hidden="true">Z</span><span><strong>Ziggy</strong><small>Cão · Border collie</small></span></span></td>
+                  <td data-label="Tutor">Rodrigo Farias</td>
+                  <td data-label="Serviço">Imagem (raio-X e ultrassom)</td>
+                  <td data-label="Origem"><span class="origin-chip"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</span></td>
+                  <td data-label="Status"><span class="status-pill status-pill--aguardando"><span class="status-pill__dot" aria-hidden="true"></span>Aguardando</span></td>
+                </tr>
+                <tr data-status="confirmado" data-search="amora fernanda lima cirurgia cadela pit mix 11:00">
+                  <td data-label="Horário"><time datetime="11:00">11:00</time></td>
+                  <td data-label="Pet"><span class="pet-cell"><span class="pet-avatar pet-avatar--sand" aria-hidden="true">A</span><span><strong>Amora</strong><small>Cadela · Pit mix</small></span></span></td>
+                  <td data-label="Tutor">Fernanda Lima</td>
+                  <td data-label="Serviço">Cirurgia</td>
+                  <td data-label="Origem"><span class="origin-chip"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</span></td>
+                  <td data-label="Status"><span class="status-pill status-pill--confirmado"><span class="status-pill__dot" aria-hidden="true"></span>Confirmado</span></td>
+                </tr>
+                <tr data-status="aguardando" data-search="simba tiago mendes vacinação gato laranja 11:30">
+                  <td data-label="Horário"><time datetime="11:30">11:30</time></td>
+                  <td data-label="Pet"><span class="pet-cell"><span class="pet-avatar pet-avatar--sand" aria-hidden="true">S</span><span><strong>Simba</strong><small>Gato · Laranja</small></span></span></td>
+                  <td data-label="Tutor">Tiago Mendes</td>
+                  <td data-label="Serviço">Vacinação</td>
+                  <td data-label="Origem"><span class="origin-chip"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</span></td>
+                  <td data-label="Status"><span class="status-pill status-pill--aguardando"><span class="status-pill__dot" aria-hidden="true"></span>Aguardando</span></td>
+                </tr>
+                <tr data-status="aguardando" data-search="cacau bianca rocha clínica geral cadela poodle 13:30">
+                  <td data-label="Horário"><time datetime="13:30">13:30</time></td>
+                  <td data-label="Pet"><span class="pet-cell"><span class="pet-avatar pet-avatar--rose" aria-hidden="true">C</span><span><strong>Cacau</strong><small>Cadela · Poodle</small></span></span></td>
+                  <td data-label="Tutor">Bianca Rocha</td>
+                  <td data-label="Serviço">Clínica geral</td>
+                  <td data-label="Origem"><span class="origin-chip"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</span></td>
+                  <td data-label="Status"><span class="status-pill status-pill--aguardando"><span class="status-pill__dot" aria-hidden="true"></span>Aguardando</span></td>
+                </tr>
+                <tr id="agenda-empty" hidden>
+                  <td colspan="6">
+                    <div class="agenda-empty">
+                      <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+                      <strong>Nenhum agendamento encontrado.</strong>
+                      <span>Tente outro termo ou limpe os filtros para ver a agenda completa.</span>
+                      <button class="text-link" type="button" id="clear-filters">Limpar filtros</button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- COLUNA LATERAL -->
+        <div class="app-rail">
+          <!-- FILA DE EMERGÊNCIA -->
+          <section class="panel-card queue-card" id="emergencias" aria-labelledby="queue-title">
+            <div class="panel-card__head">
+              <div>
+                <h2 id="queue-title">Fila de emergência</h2>
+                <p class="panel-card__sub">Ordenada por risco após a triagem inicial.</p>
+              </div>
+              <span class="count-badge count-badge--alert" id="queue-badge">3 na fila</span>
+            </div>
+
+            <ul class="queue-list" id="emergency-list">
+              <li class="queue-item" data-priority="vermelho">
+                <div class="queue-item__top">
+                  <span class="priority priority--red">Vermelho · Imediato</span>
+                  <span class="queue-item__wait"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>há 6 min</span>
+                </div>
+                <div class="queue-item__main">
+                  <div>
+                    <h3>Pandora <small>Gata · 4 anos</small></h3>
+                    <p class="queue-item__tutor">Tutora: Lívia Azevedo</p>
+                    <p class="queue-item__complaint">Dificuldade para respirar</p>
+                  </div>
+                  <button class="btn btn--bordeaux btn--sm js-start-emergency" type="button" data-pet="Pandora">Iniciar atendimento</button>
+                </div>
+              </li>
+              <li class="queue-item" data-priority="laranja">
+                <div class="queue-item__top">
+                  <span class="priority priority--orange">Laranja · Muito urgente</span>
+                  <span class="queue-item__wait"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>há 14 min</span>
+                </div>
+                <div class="queue-item__main">
+                  <div>
+                    <h3>Bidu <small>Cão · 9 anos</small></h3>
+                    <p class="queue-item__tutor">Tutor: Otávio Nunes</p>
+                    <p class="queue-item__complaint">Vômito com sangue</p>
+                  </div>
+                  <button class="btn btn--bordeaux btn--sm js-start-emergency" type="button" data-pet="Bidu">Iniciar atendimento</button>
+                </div>
+              </li>
+              <li class="queue-item" data-priority="amarelo">
+                <div class="queue-item__top">
+                  <span class="priority priority--yellow">Amarelo · Urgente</span>
+                  <span class="queue-item__wait"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>há 22 min</span>
+                </div>
+                <div class="queue-item__main">
+                  <div>
+                    <h3>Kiara <small>Cadela · 2 anos</small></h3>
+                    <p class="queue-item__tutor">Tutora: Simone Bastos</p>
+                    <p class="queue-item__complaint">Possível ingestão de corpo estranho</p>
+                  </div>
+                  <button class="btn btn--bordeaux btn--sm js-start-emergency" type="button" data-pet="Kiara">Iniciar atendimento</button>
+                </div>
+              </li>
+            </ul>
+            <p class="queue-note"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>Clique em “Iniciar atendimento” para simular a chamada. Os dados e horários são fictícios.</span></p>
+          </section>
+
+          <!-- LEMBRETES DE VACINA -->
+          <section class="panel-card vaccine-card" id="vacinas" aria-labelledby="vaccine-title">
+            <div class="panel-card__head">
+              <div>
+                <h2 id="vaccine-title">Lembretes de vacina</h2>
+                <p class="panel-card__sub">Contatos que a recepção pode acionar nesta semana.</p>
+              </div>
+              <span class="count-badge">4 lembretes</span>
+            </div>
+
+            <ul class="vaccine-list">
+              <li class="vaccine-item">
+                <span class="vaccine-avatar" aria-hidden="true">N</span>
+                <div class="vaccine-item__info">
+                  <h3>Nina <small>Gata · Patrícia Lemos</small></h3>
+                  <p>V10 · 3ª dose</p>
+                </div>
+                <div class="vaccine-item__side">
+                  <span class="due due--today">Vence hoje</span>
+                  <button class="btn btn--outline btn--sm js-send-reminder" type="button" data-pet="Nina" data-tutor="Patrícia Lemos">
+                    <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg><span>Enviar lembrete</span>
+                  </button>
+                </div>
+              </li>
+              <li class="vaccine-item">
+                <span class="vaccine-avatar vaccine-avatar--sand" aria-hidden="true">B</span>
+                <div class="vaccine-item__info">
+                  <h3>Bento <small>Cão · André Sales</small></h3>
+                  <p>Antirrábica</p>
+                </div>
+                <div class="vaccine-item__side">
+                  <span class="due">Em 2 dias</span>
+                  <button class="btn btn--outline btn--sm js-send-reminder" type="button" data-pet="Bento" data-tutor="André Sales">
+                    <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg><span>Enviar lembrete</span>
+                  </button>
+                </div>
+              </li>
+              <li class="vaccine-item">
+                <span class="vaccine-avatar vaccine-avatar--teal" aria-hidden="true">M</span>
+                <div class="vaccine-item__info">
+                  <h3>Mel <small>Gata · Camila Duarte</small></h3>
+                  <p>Quádrupla felina</p>
+                </div>
+                <div class="vaccine-item__side">
+                  <span class="due">Em 5 dias</span>
+                  <button class="btn btn--outline btn--sm js-send-reminder" type="button" data-pet="Mel" data-tutor="Camila Duarte">
+                    <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg><span>Enviar lembrete</span>
+                  </button>
+                </div>
+              </li>
+              <li class="vaccine-item">
+                <span class="vaccine-avatar vaccine-avatar--rose" aria-hidden="true">S</span>
+                <div class="vaccine-item__info">
+                  <h3>Simba <small>Gato · Tiago Mendes</small></h3>
+                  <p>V10 · reforço</p>
+                </div>
+                <div class="vaccine-item__side">
+                  <span class="due due--late">Atrasada há 2 dias</span>
+                  <button class="btn btn--outline btn--sm js-send-reminder" type="button" data-pet="Simba" data-tutor="Tiago Mendes">
+                    <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg><span>Enviar lembrete</span>
+                  </button>
+                </div>
+              </li>
+            </ul>
+            <p class="queue-note"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>Os lembretes são simulados: nenhuma mensagem real é enviada.</span></p>
+          </section>
+        </div>
+      </div>
+
+      <footer class="app-footer">
+        <p><strong>VidaPet OS</strong> · Painel da recepção — prévia demonstrativa com dados fictícios.</p>
+        <p>Desenvolvido por <strong>LaCode</strong> <span aria-hidden="true">·</span> <a href="index.html">Voltar ao site <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></p>
+      </footer>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
