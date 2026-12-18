@@ -231,6 +231,6 @@ removida.
   `http://127.0.0.1:8765/index.html` (recomendado para carregar as fontes via HTTP).
 - `painel.html` está na mesma pasta e é linkado do hero, do menu mobile, do cabeçalho fixo, do
   rodapé e do callout do painel.
-- Todos os caminhos são relativos (`assets/...`, `styles.css`, `script.js`), prontos para publicação
-  em subpasta do GitHub Pages. Para compartilhamento em redes, troque `og:image`/`twitter:image` por
-  URLs absolutas após publicar.
+- Todos os caminhos locais são relativos (`assets/...`, `styles.css`, `script.js`), prontos para
+  publicação em subpasta do GitHub Pages. As tags `og:image`/`twitter:image` já apontam para as URLs
+  absolutas da publicação em https://joaopedrovl.github.io/SitesDemonstrativos/vidapet/.

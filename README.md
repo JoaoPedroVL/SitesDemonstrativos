@@ -18,7 +18,8 @@ Repositório com sites demonstrativos para apresentação comercial.
 - Stack: HTML, CSS, JS puros
 
 ### 🐾 VidaPet — Hospital Veterinário 24h
-**Localização:** `vidapet/`
+**Localização:** `vidapet/`  
+**Demonstração:** https://joaopedrovl.github.io/SitesDemonstrativos/vidapet/
 - Site one-page para hospital veterinário fictício em Linhares/ES
 - Emergência 24h em destaque e agendamento em 4 etapas via WhatsApp
 - Hero com alternador cão/gato e painel da recepção demonstrativo (`painel.html`)

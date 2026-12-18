@@ -20,6 +20,8 @@ one-page e um painel da recepção para apresentação comercial.
 - Links de WhatsApp e dados de contato **fictícios**, com avisos de demonstração no site e no painel.
 - Imagens ilustrativas e cartões Open Graph próprios.
 
+**Demonstração:** https://joaopedrovl.github.io/SitesDemonstrativos/vidapet/
+
 ## Como visualizar
 
 Abra `index.html` diretamente ou, para carregar as fontes via HTTP, execute na raiz do projeto:
